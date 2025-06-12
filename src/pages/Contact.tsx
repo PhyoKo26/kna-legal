@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+// import emailjs from "@emailjs/browser";
 import toast, { Toaster } from "react-hot-toast";
 
 const Contact: React.FC = () => {
@@ -9,6 +10,7 @@ const Contact: React.FC = () => {
         message: "",
     });
 
+    const [loading, setLoading] = useState(false);
     const [errors, setErrors] = useState<{ [key: string]: string }>({});
     const [submitted, setSubmitted] = useState(false);
 
@@ -52,13 +54,35 @@ const Contact: React.FC = () => {
 
         if (!validate()) return;
 
+        setLoading(true);
         // Simulate sending message
-        setTimeout(() => {
-            toast.success("Message sent successfully!");
+        toast.promise(
+            // emailjs.send(
+            //     "service_drmz22k",        // Your EmailJS service ID(service_e6nu6uk)
+            //     "template_tr5f2nb",       // Your EmailJS template ID(template_27c1hws)
+            //     formData,                 // Your email template parameters
+            //     "4cHSjERhSHWOiNm4_"       // Your EmailJS public key(xyDqAWIFcxP4cjkON)
+            // ),
+            new Promise((resolve) => {
+                setTimeout(() => {
+                    resolve('Success');
+                }, 1500); // Simulate 2 seconds delay
+            }),
+            {
+                loading: "Sending message...",
+                success: <b>Message sent successfully!</b>,
+                error: <b>Failed to send message. Please try again.</b>,
+            }
+        ).then(() => {
+            setLoading(false);
             setFormData({ name: "", email: "", phone: "", message: "" });
             setErrors({});
             setSubmitted(false);
-        }, 700);
+        }).catch((error) => {
+            setLoading(false);
+            console.error(error);
+        });
+
     };
 
     return (
@@ -85,8 +109,8 @@ const Contact: React.FC = () => {
                         onChange={handleChange}
                         placeholder="John Doe"
                         className={`w-full rounded-md border px-4 py-3 text-primaryBlue-900 placeholder-primaryBlue-300 focus:outline-none focus:ring-2 transition ${errors.name && submitted
-                                ? "border-primaryGold focus:ring-primaryGold"
-                                : "border-primaryBlue-200 focus:ring-primaryBlue-500"
+                            ? "border-primaryGold focus:ring-primaryGold"
+                            : "border-primaryBlue-200 focus:ring-primaryBlue-500"
                             }`}
                         aria-invalid={!!(errors.name && submitted)}
                         aria-describedby="name-error"
@@ -118,8 +142,8 @@ const Contact: React.FC = () => {
                         onChange={handleChange}
                         placeholder="john@example.com"
                         className={`w-full rounded-md border px-4 py-3 text-primaryBlue-900 placeholder-primaryBlue-300 focus:outline-none focus:ring-2 transition ${errors.email && submitted
-                                ? "border-primaryGold focus:ring-primaryGold"
-                                : "border-primaryBlue-200 focus:ring-primaryBlue-500"
+                            ? "border-primaryGold focus:ring-primaryGold"
+                            : "border-primaryBlue-200 focus:ring-primaryBlue-500"
                             }`}
                         aria-invalid={!!(errors.email && submitted)}
                         aria-describedby="email-error"
@@ -151,8 +175,8 @@ const Contact: React.FC = () => {
                         onChange={handleChange}
                         placeholder="+1 (234) 567-890"
                         className={`w-full rounded-md border px-4 py-3 text-primaryBlue-900 placeholder-primaryBlue-300 focus:outline-none focus:ring-2 transition ${errors.phone && submitted
-                                ? "border-primaryGold focus:ring-primaryGold"
-                                : "border-primaryBlue-200 focus:ring-primaryBlue-500"
+                            ? "border-primaryGold focus:ring-primaryGold"
+                            : "border-primaryBlue-200 focus:ring-primaryBlue-500"
                             }`}
                         aria-invalid={!!(errors.phone && submitted)}
                         aria-describedby="phone-error"
@@ -184,8 +208,8 @@ const Contact: React.FC = () => {
                         onChange={handleChange}
                         placeholder="Write your message here..."
                         className={`w-full rounded-md border px-4 py-3 text-primaryBlue-900 placeholder-primaryBlue-300 focus:outline-none focus:ring-2 transition resize-none ${errors.message && submitted
-                                ? "border-primaryGold focus:ring-primaryGold"
-                                : "border-primaryBlue-200 focus:ring-primaryBlue-500"
+                            ? "border-primaryGold focus:ring-primaryGold"
+                            : "border-primaryBlue-200 focus:ring-primaryBlue-500"
                             }`}
                         aria-invalid={!!(errors.message && submitted)}
                         aria-describedby="message-error"
@@ -203,9 +227,9 @@ const Contact: React.FC = () => {
 
                 <button
                     type="submit"
-                    className="w-full bg-primaryGold text-primaryBlue-900 font-semibold py-3 rounded-md shadow hover:bg-primaryGold-700 focus:outline-none focus:ring-2 focus:ring-primaryGold transition"
+                    className={`w-full bg-primaryGold text-primaryBlue-900 font-semibold py-3 rounded-md shadow focus:outline-none focus:ring-2 focus:ring-primaryGold transition ${loading ? "opacity-50 cursor-not-allowed" : "hover:bg-primaryGold-700"}`}
                 >
-                    Send Message
+                    {loading ? "Sending..." : "Send Message"}
                 </button>
             </form>
         </main>

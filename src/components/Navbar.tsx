@@ -9,7 +9,7 @@ const navLinks = [
     { to: "/services", label: "Services" },
     { to: "/team", label: "Our Team" },
     { to: "/contact", label: "Contact" },
-    { to: "/faq", label: "FAQ" },
+    // { to: "/faq", label: "FAQ" },
 ];
 
 const languages = [
@@ -39,7 +39,7 @@ const Navbar: React.FC = () => {
                         className="text-2xl font-serif font-bold text-primaryGold tracking-wide"
                         onClick={() => setMenuOpen(false)}
                     >
-                        K&amp;A Law Firm
+                        K&amp;A Legal
                     </NavLink>
 
                     {/* Desktop Menu */}
