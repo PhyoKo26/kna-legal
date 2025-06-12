@@ -5,7 +5,7 @@ import Services from "./pages/Services";
 import ServiceDetail from "./pages/ServiceDetail";
 import Team from "./pages/Team";
 import Contact from "./pages/Contact";
-// import FAQ from "./pages/FAQ";
+import FAQ from "./pages/FAQ";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Terms from "./pages/Terms";
 import { FaExclamationTriangle } from "react-icons/fa";
@@ -45,7 +45,7 @@ export const routes: RouteObject[] = [
     { path: "/services/:id", element: <ServiceDetail /> },
     { path: "/team", element: <Team /> },
     { path: "/contact", element: <Contact /> },
-    // { path: "/faq", element: <FAQ /> },
+    { path: "/faq", element: <FAQ /> },
     { path: "/privacy-policy", element: <PrivacyPolicy /> },
     { path: "/terms", element: <Terms /> },
     // ✅ 404 route must be last
