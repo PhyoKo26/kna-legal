@@ -39,7 +39,7 @@ const Navbar: React.FC = () => {
                         className="text-2xl font-serif font-bold text-primaryGold tracking-wide"
                         onClick={() => setMenuOpen(false)}
                     >
-                        K&amp;A Legal
+                        K&amp;A Law Firm
                     </NavLink>
 
                     {/* Desktop Menu */}
