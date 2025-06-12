@@ -1,2 +1,1 @@
-# kna-legal
-knalegal
+# kna-lawfirm
