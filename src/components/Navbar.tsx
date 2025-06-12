@@ -9,7 +9,7 @@ const navLinks = [
     { to: "/services", label: "Services" },
     { to: "/team", label: "Our Team" },
     { to: "/contact", label: "Contact" },
-    { to: "/faq", label: "FAQ" },
+    // { to: "/faq", label: "FAQ" },
 ];
 
 const languages = [
