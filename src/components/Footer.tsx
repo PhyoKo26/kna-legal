@@ -1,5 +1,5 @@
 import React from "react";
-import { FaEnvelope, FaFacebookF, FaFileContract, FaMapMarkerAlt, FaPhoneAlt, FaShieldAlt } from "react-icons/fa";
+import { FaEnvelope, FaFileContract, FaMapMarkerAlt, FaPhoneAlt, FaShieldAlt } from "react-icons/fa";
 import { Link } from "react-router-dom";
 
 const Footer: React.FC = () => {
