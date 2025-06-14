@@ -6,7 +6,7 @@ const TermsAndConditions: React.FC = () => {
             <section className="mb-8">
                 <h3 className="text-xl font-semibold text-gray-800 mb-3">Introduction</h3>
                 <p className="text-gray-700 mb-2">
-                    Welcome to K&amp;A Law Firm. These Terms and Conditions ("Terms") govern your use of our website and legal services. By accessing or using our services, you agree to comply with and be bound by these Terms. If you do not agree, please do not use our services.
+                    Welcome to K&amp;A Legal. These Terms and Conditions ("Terms") govern your use of our website and legal services. By accessing or using our services, you agree to comply with and be bound by these Terms. If you do not agree, please do not use our services.
                 </p>
             </section>
 
@@ -26,14 +26,14 @@ const TermsAndConditions: React.FC = () => {
             <section className="mb-8">
                 <h3 className="text-xl font-semibold text-gray-800 mb-3">Intellectual Property</h3>
                 <p className="text-gray-700">
-                    All content on this website, including text, graphics, logos, and software, is the property of K&amp;A Law Firm or its licensors and is protected by intellectual property laws. You may not reproduce, distribute, or create derivative works without our prior written consent.
+                    All content on this website, including text, graphics, logos, and software, is the property of K&amp;A Legal or its licensors and is protected by intellectual property laws. You may not reproduce, distribute, or create derivative works without our prior written consent.
                 </p>
             </section>
 
             <section className="mb-8">
                 <h3 className="text-xl font-semibold text-gray-800 mb-3">Limitation of Liability</h3>
                 <p className="text-gray-700">
-                    K&amp;A Law Firm provides services on an "as is" basis and makes no warranties regarding the accuracy or completeness of information. We are not liable for any damages arising from your use of our website or services, to the fullest extent permitted by law.
+                    K&amp;A Legal provides services on an "as is" basis and makes no warranties regarding the accuracy or completeness of information. We are not liable for any damages arising from your use of our website or services, to the fullest extent permitted by law.
                 </p>
             </section>
 
@@ -64,7 +64,7 @@ const TermsAndConditions: React.FC = () => {
                     If you have any questions about these Terms, please contact us at:
                 </p>
                 <p className="text-gray-700">
-                    K&amp;A Law Firm<br />
+                    K&amp;A Legal<br />
                     123 Main Street, City, Country<br />
                     Email: info@kalawfirm.com<br />
                     Phone: (123) 456-7890

@@ -1,152 +1,137 @@
 import React from "react";
+import { FaBalanceScale, FaHandshake, FaLightbulb, FaUserShield, FaBuilding, FaGavel, FaLandmark, FaUniversity } from "react-icons/fa";
 
-const timelineEvents = [
+const values = [
     {
-        year: "1998",
-        title: "Founded",
-        desc: "K&A Law Firm was established with a vision to deliver personalized legal services.",
+        icon: <FaUserShield className="text-primaryGold text-3xl mb-2" />,
+        title: "Integrity",
+        desc: "We uphold the highest ethical standards in every aspect of our work.",
     },
     {
-        year: "2005",
-        title: "Growth & Expansion",
-        desc: "Expanded practice areas to include corporate and family law, growing our client base significantly.",
+        icon: <FaBalanceScale className="text-primaryGold text-3xl mb-2" />,
+        title: "Excellence",
+        desc: "We strive for legal precision and strategic insight in all our services.",
     },
     {
-        year: "2015",
-        title: "Innovative Solutions",
-        desc: "Adopted cutting-edge legal technology to enhance client communication and case management.",
+        icon: <FaHandshake className="text-primaryGold text-3xl mb-2" />,
+        title: "Client-Centricity",
+        desc: "We prioritize our clients’ goals and tailor our approach to meet their unique needs.",
     },
     {
-        year: "2024",
-        title: "Today",
-        desc: "Continuing to provide trusted, innovative legal services with a client-first philosophy.",
+        icon: <FaLightbulb className="text-primaryGold text-3xl mb-2" />,
+        title: "Innovation",
+        desc: "We embrace modern legal tools and thinking to stay ahead in a rapidly changing world.",
+    },
+];
+
+const expertise = [
+    {
+        icon: <FaBuilding className="text-primaryBlue-700 text-2xl mb-2" />,
+        title: "Corporate & Commercial Law",
+        desc: "Structuring, mergers and acquisitions, joint ventures, and corporate governance.",
+    },
+    {
+        icon: <FaLandmark className="text-primaryBlue-700 text-2xl mb-2" />,
+        title: "Foreign Investment Advisory",
+        desc: "Guiding international clients through Myanmar’s regulatory landscape.",
+    },
+    {
+        icon: <FaUserShield className="text-primaryBlue-700 text-2xl mb-2" />,
+        title: "Regulatory Compliance",
+        desc: "Ensuring businesses meet local and international legal standards.",
+    },
+    {
+        icon: <FaGavel className="text-primaryBlue-700 text-2xl mb-2" />,
+        title: "Dispute Resolution",
+        desc: "Representing clients in litigation, arbitration, and alternative dispute resolution.",
+    },
+    {
+        icon: <FaUniversity className="text-primaryBlue-700 text-2xl mb-2" />,
+        title: "Real Estate & Infrastructure",
+        desc: "Advising on property transactions, development projects, and land use regulations.",
+    },
+    {
+        icon: <FaBalanceScale className="text-primaryBlue-700 text-2xl mb-2" />,
+        title: "Banking & Finance",
+        desc: "Supporting financial institutions and borrowers with transactional and regulatory matters.",
     },
 ];
 
 const About: React.FC = () => (
     <main className="max-w-5xl mx-auto py-16 px-6 sm:px-12">
         {/* Hero Section */}
-        <section className="text-center mb-16">
-            <h1 className="text-5xl font-extrabold text-primaryBlue-900 mb-4">
-                About K&amp;A Law Firm
+        <section className="relative text-center mb-20">
+            <div className="absolute inset-0 bg-gradient-to-r from-primaryGold/10 via-primaryGold/0 to-primaryBlue-100/30 pointer-events-none rounded-3xl blur-md" />
+            <h1 className="relative text-5xl font-extrabold text-primaryBlue-900 mb-4 drop-shadow-lg tracking-tight">
+                About Us
             </h1>
-            <p className="text-xl text-primaryBlue-700 max-w-3xl mx-auto">
-                Trusted legal advisors delivering excellence, integrity, and results since 1998.
-            </p>
+            {/* <p className="relative text-xl text-primaryBlue-700 max-w-3xl mx-auto font-medium">
+                <span className="font-semibold text-primaryGold">K &amp; A Legal Alliance Limited</span> is a dynamic and forward-thinking law firm founded by <span className="font-semibold">Kyi Chan Nyein</span> and <span className="font-semibold">Saw Nyan Htun</span>, two seasoned legal professionals with extensive experience in international and domestic legal practice.
+            </p> */}
         </section>
 
-        {/* Firm Overview */}
+        {/* Founders */}
+        <section className="mb-16 w-full bg-gradient-to-b from-primaryGold/20 to-primaryBlue-50 rounded-3xl shadow-xl p-10 overflow-hidden flex flex-col md:flex-row">
+            {/* Bio and Narrative Column */}
+            <div className="flex-grow max-w-7xl mx-auto md:w-2/3 flex flex-col justify-center">
+                <h2 className="text-3xl font-extrabold text-primaryBlue-900 mb-4">Founders</h2>
+                <p className="text-primaryBlue-800 text-lg leading-relaxed mb-4">
+                    <span className="font-semibold text-primaryGold">K &amp; A Legal Alliance Limited</span> is a dynamic and forward-thinking law firm founded by <span className="font-semibold">Kyi Chan Nyein</span> and <span className="font-semibold">Saw Nyan Htun</span>, two seasoned legal professionals with extensive experience in international and domestic legal practice.
+                </p>
+                <p className="text-primaryBlue-700 text-base mb-3">
+                    Prior to establishing K &amp; A, both founders served as lawyers at <span className="font-semibold text-primaryBlue-900">Nishimura &amp; Asahi</span>, one of Asia’s most prestigious law firms, where they gained invaluable exposure to high-stakes legal matters and complex cross-border transactions.
+                </p>
+                <p className="text-primaryBlue-700 text-base">
+                    Drawing on their deep understanding of both Myanmar’s legal framework and international best practices, Kyi Chan Nyein and Saw Nyan Htun envisioned a firm that bridges global standards with local insight. <span className="font-semibold text-primaryGold">K &amp; A Legal Alliance</span> was born out of this vision—to provide sophisticated, reliable, and client-centric legal services that meet the evolving needs of businesses and individuals in Myanmar and beyond.
+                </p>
+            </div>
+        </section>
+
+
+        {/* Mission */}
         <section className="mb-16 max-w-3xl mx-auto text-center">
-            <h2 className="text-3xl font-bold mb-4 text-primaryBlue-900">Who We Are</h2>
-            <p className="text-primaryBlue-700 text-lg leading-relaxed">
-                K&amp;A Law Firm is a full-service legal practice committed to delivering expert counsel and personalized service. With decades of experience across multiple practice areas, we pride ourselves on integrity, innovation, and client success.
-            </p>
+            <h2 className="text-3xl font-bold mb-4 text-primaryBlue-900">Our Mission</h2>
+            <blockquote className="text-primaryBlue-700 text-lg leading-relaxed italic border-l-4 border-primaryGold pl-6 bg-primaryBlue-50 rounded-md py-4 shadow-sm">
+                Our mission is to deliver exceptional legal counsel with integrity, precision, and a commitment to excellence. We aim to be a trusted partner to our clients, helping them navigate legal complexities with confidence and clarity.
+            </blockquote>
         </section>
 
-        {/* Mission, Vision & Values */}
-        <section className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-20 text-center">
-            <div className="bg-primaryBlue-50 p-8 rounded-lg shadow-md">
-                <h2 className="text-2xl font-semibold text-primaryBlue-900 mb-3">Our Mission</h2>
-                <p className="text-primaryBlue-700">
-                    To provide client-focused legal solutions with compassion, professionalism, and unwavering commitment.
-                </p>
-            </div>
-            <div className="bg-primaryBlue-50 p-8 rounded-lg shadow-md">
-                <h2 className="text-2xl font-semibold text-primaryBlue-900 mb-3">Our Vision</h2>
-                <p className="text-primaryBlue-700">
-                    To be the leading law firm recognized for integrity, innovation, and exceptional client service.
-                </p>
-            </div>
-            <div className="bg-primaryBlue-50 p-8 rounded-lg shadow-md">
-                <h2 className="text-2xl font-semibold text-primaryBlue-900 mb-3">Our Values</h2>
-                <ul className="list-disc list-inside text-primaryBlue-700 text-left max-w-xs mx-auto">
-                    <li>Integrity & Ethics</li>
-                    <li>Client-Centered Approach</li>
-                    <li>Excellence & Innovation</li>
-                    <li>Respect & Compassion</li>
-                    <li>Continuous Learning</li>
-                </ul>
-            </div>
-        </section>
-
-        {/* Practice Areas */}
-        <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold mb-8 text-center text-primaryBlue-900">Our Practice Areas</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 text-primaryBlue-700">
-                <div className="bg-primaryBlue-50 p-6 rounded-lg shadow-md">
-                    <h3 className="font-semibold mb-2 text-primaryBlue-900">Corporate Law</h3>
-                    <p>Advising businesses on formation, contracts, compliance, mergers, and acquisitions.</p>
-                </div>
-                <div className="bg-primaryBlue-50 p-6 rounded-lg shadow-md">
-                    <h3 className="font-semibold mb-2 text-primaryBlue-900">Family Law</h3>
-                    <p>Compassionate guidance on divorce, child custody, adoption, and related matters.</p>
-                </div>
-                <div className="bg-primaryBlue-50 p-6 rounded-lg shadow-md">
-                    <h3 className="font-semibold mb-2 text-primaryBlue-900">Criminal Defense</h3>
-                    <p>Protecting your rights with aggressive and strategic defense representation.</p>
-                </div>
-            </div>
-        </section>
-
-        {/* History Timeline */}
-        <section className="mb-20">
-            <h2 className="text-3xl font-bold mb-8 text-center text-primaryBlue-900">Our Journey</h2>
-            <ol className="relative max-w-4xl mx-auto">
-                {timelineEvents.map(({ year, title, desc }, index) => (
-                    <li key={year} className="mb-10 ml-6 relative">
-                        {/* Year badge */}
-                        <span className="absolute -left-8 top-0 flex h-8 w-8 px-8 items-center justify-center rounded-xl bg-primaryGold ring-8 ring-white text-white font-bold text-sm select-none">
-                            {year}
-                        </span>
-
-                        {/* Vertical line segment except last item */}
-                        {index !== timelineEvents.length - 1 && (
-                            <span className="absolute left-0 top-10 h-full border-l border-primaryGold-300"></span>
-                        )}
-
-                        {/* Content */}
-                        <h3 className="text-lg font-semibold text-primaryBlue-900 pl-10">{title}</h3>
-                        <p className="text-primaryBlue-700 pl-10">{desc}</p>
-                    </li>
+        {/* Values */}
+        <section className="mb-20 max-w-4xl mx-auto">
+            <h2 className="text-3xl font-bold mb-8 text-center text-primaryBlue-900">Our Values</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                {values.map((v) => (
+                    <div key={v.title} className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition group border-l-4 border-primaryGold">
+                        <div className="flex flex-col items-center">
+                            {v.icon}
+                            <h3 className="font-semibold mb-2 text-primaryGold text-xl">{v.title}</h3>
+                        </div>
+                        <p className="text-primaryBlue-700 text-center">{v.desc}</p>
+                    </div>
                 ))}
-            </ol>
-        </section>
-
-        {/* Accreditations & Awards */}
-        <section className="mb-16 max-w-3xl mx-auto text-center">
-            <h2 className="text-3xl font-bold mb-6 text-primaryBlue-900">Accreditations & Awards</h2>
-            <p className="text-primaryBlue-700 mb-4">
-                Proud members of the State Bar Association, Accredited Mediators, and recipients of the Excellence in Legal Service Award 2023.
-            </p>
-        </section>
-
-        {/* Client Testimonials */}
-        <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold mb-8 text-center text-primaryBlue-900">Client Testimonials</h2>
-            <div className="space-y-8">
-                <blockquote className="border-l-4 border-primaryGold pl-6 italic text-primaryBlue-700">
-                    "K&A Law Firm handled my case with professionalism and care. Their expertise made all the difference."
-                    <footer className="mt-2 font-semibold">- Sarah M.</footer>
-                </blockquote>
-                <blockquote className="border-l-4 border-primaryGold pl-6 italic text-primaryBlue-700">
-                    "Highly recommend for anyone needing trustworthy and effective legal counsel."
-                    <footer className="mt-2 font-semibold">- Michael T.</footer>
-                </blockquote>
             </div>
         </section>
 
-        {/* Call to Action */}
-        <section className="text-center max-w-3xl mx-auto">
-            <h2 className="text-2xl font-semibold mb-4 text-primaryBlue-900">Ready to Discuss Your Case?</h2>
-            <p className="mb-6 text-primaryBlue-700">
-                Contact K&amp;A Law Firm today for a confidential consultation.
+        {/* Expertise */}
+        <section className="mb-20 max-w-5xl mx-auto">
+            <h2 className="text-3xl font-bold mb-8 text-center text-primaryBlue-900">Our Expertise</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 text-primaryBlue-700">
+                {expertise.map((area) => (
+                    <div key={area.title} className="bg-primaryBlue-50 p-6 rounded-lg shadow-md hover:scale-105 transition-transform flex flex-col items-center">
+                        {area.icon}
+                        <h3 className="font-semibold mb-2 text-primaryBlue-900 text-center">{area.title}</h3>
+                        <p className="text-center">{area.desc}</p>
+                    </div>
+                ))}
+            </div>
+        </section>
+
+        {/* Why Choose Us */}
+        <section className="mb-20 max-w-3xl mx-auto text-center bg-gradient-to-r from-primaryGold/10 via-white to-primaryBlue-50 rounded-xl p-10 shadow-lg">
+            <h2 className="text-3xl font-bold mb-6 text-primaryBlue-900">Why Choose Us?</h2>
+            <p className="text-primaryBlue-700 text-lg leading-relaxed">
+                At <span className="font-semibold text-primaryGold">K &amp; A Legal Alliance</span>, we combine global experience with local expertise to deliver legal solutions that are both practical and strategic. Our team is dedicated to building long-term relationships based on trust, transparency, and results. Whether you're a multinational corporation entering the Myanmar market or a local enterprise seeking legal clarity, we are here to guide you every step of the way.
             </p>
-            <a
-                href="/contact"
-                className="inline-block bg-primaryGold text-primaryBlue-900 px-8 py-3 rounded-lg font-semibold hover:bg-primaryGold-700 transition"
-            >
-                Get in Touch
-            </a>
         </section>
     </main>
 );

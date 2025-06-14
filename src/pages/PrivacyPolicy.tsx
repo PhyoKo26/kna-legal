@@ -6,10 +6,10 @@ const PrivacyPolicy: React.FC = () => {
             <section className="mb-8">
                 <h3 className="text-xl font-semibold text-gray-800 mb-3">Introduction</h3>
                 <p className="text-gray-700 mb-2">
-                    K&amp;A Law Firm recognizes the importance of privacy and the sensitivity of personal information. As lawyers, we have a professional obligation to keep confidential all information we receive within a lawyer-client relationship [1]. We are committed to protecting any personal information we hold. This Privacy Policy outlines how we manage your personal information and safeguard your privacy.
+                    K&amp;A Legal recognizes the importance of privacy and the sensitivity of personal information. As lawyers, we have a professional obligation to keep confidential all information we receive within a lawyer-client relationship [1]. We are committed to protecting any personal information we hold. This Privacy Policy outlines how we manage your personal information and safeguard your privacy.
                 </p>
                 <p className="text-gray-700">
-                    This policy applies to all personal information collected, used, or disclosed by K&amp;A Law Firm, whether through our website, in person, or through other means.
+                    This policy applies to all personal information collected, used, or disclosed by K&amp;A Legal, whether through our website, in person, or through other means.
                 </p>
             </section>
 
@@ -109,7 +109,7 @@ const PrivacyPolicy: React.FC = () => {
                     If you have any questions about this Privacy Policy, please contact us at:
                 </p>
                 <p className="text-gray-700">
-                    K&amp;A Law Firm<br />
+                    K&amp;A Legal<br />
                     123 Main Street, City, Country<br />
                     Email: info@kalawfirm.com<br />
                     Phone: (123) 456-7890

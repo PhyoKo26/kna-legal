@@ -11,29 +11,49 @@ const Footer: React.FC = () => {
                     <h3 className="text-xl font-semibold mb-4 text-primaryGold">Contact Us</h3>
                     <address className="not-italic space-y-4 text-primaryGold">
                         <p className="flex items-center space-x-3">
-                            <FaMapMarkerAlt className="text-primaryGold" />
+                            <span>
+                                <FaMapMarkerAlt className="text-primaryGold" />
+                            </span>
                             <a
-                                href="https://www.google.com/maps/place/Junction+City/@16.7790125,96.151744,17z/data=!3m1!4b1!4m6!3m5!1s0x30c1ec821e07a833:0xdde741e3cd511209!8m2!3d16.7790074!4d96.1543189!16s%2Fg%2F11cn33pqhp?entry=ttu"
+                                href="https://maps.app.goo.gl/MhxzQ4iNbtFgAuWQ8"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="hover:underline"
                             >
-                                Junction City, 123 Main Street, City, Country
+                                Address: #403, Building F, 4th Floor, Kabar Aye Villa Housing, Kabar Aye Pagoda Road, (5) Ward, Mayangone Township, Yangon
                             </a>
+                        </p>
+
+                        <p className="flex items-center space-x-3">
+                            <span>
+                                <FaEnvelope className="text-primaryGold" />
+                            </span>
+                            <span className="flex flex-wrap space-x-3">
+                                <a href="mailto:kcn@knalegalalliance.com" className="hover:underline">
+                                    kcn@knalegalalliance.com
+                                </a>
+                                <a href="mailto:snh@knalegalalliance.com" className="hover:underline">
+                                    snh@knalegalalliance.com
+                                </a>
+                            </span>
                         </p>
                         <p className="flex items-center space-x-3">
-                            <FaPhoneAlt className="text-primaryGold" />
-                            <a href="tel:+1234567890" className="hover:underline">
-                                +1 (234) 567-890
-                            </a>
+                            <span>
+                                <FaPhoneAlt className="text-primaryGold" />
+                            </span>
+                            <span className="flex flex-wrap space-x-3">
+                                <a href="tel:+959787855554" className="hover:underline">
+                                    +95 9 787855554
+                                </a>
+                                <a href="tel:+959250279216" className="hover:underline">
+                                    +95 9 250279216
+                                </a>
+                                <a href="tel:+959420182076" className="hover:underline">
+                                    +95 9 420182076
+                                </a>
+                            </span>
                         </p>
-                        <p className="flex items-center space-x-3">
-                            <FaEnvelope className="text-primaryGold" />
-                            <a href="mailto:info@kalawfirm.com" className="hover:underline">
-                                info@kna-lawfirm.com
-                            </a>
-                        </p>
-                        <p className="flex items-center space-x-3 mt-4">
+                        {/* <p className="flex items-center space-x-3 mt-4">
                             <FaFacebookF className="text-primaryGold" />
                             <a
                                 href="https://www.facebook.com/yourpage"
@@ -41,9 +61,9 @@ const Footer: React.FC = () => {
                                 rel="noopener noreferrer"
                                 className="hover:underline"
                             >
-                                K&amp;A Law Firm
+                                K&amp;A Legal
                             </a>
-                        </p>
+                        </p> */}
                     </address>
                 </div>
 
@@ -70,7 +90,7 @@ const Footer: React.FC = () => {
 
                 {/* Copyright */}
                 <div className="flex items-center justify-center md:justify-end text-primaryGold text-sm">
-                    &copy; {new Date().getFullYear()} K&amp;A Law Firm. All rights reserved.
+                    &copy; {new Date().getFullYear()} K&amp;A Legal. All rights reserved.
                 </div>
             </div>
 

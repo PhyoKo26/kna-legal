@@ -9,7 +9,7 @@ const CallToAction = () => {
                 {t("call_to_action_title") || "Ready to Protect Your Rights?"}
             </h2>
             <p className="text-lg mb-8 max-w-xl mx-auto">
-                {t("call_to_action_desp") || `Contact K&A Law Firm today for a free consultation and personalized legal advice.`}
+                {t("call_to_action_desp") || `Contact K&A Legal today for a free consultation and personalized legal advice.`}
             </p>
             <a
                 href="/contact"

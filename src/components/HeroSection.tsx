@@ -1,11 +1,12 @@
 import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
+import hero from "/images/hero/hero.jpg";
 import hero1 from "/images/hero/hero-1.webp";
-import hero2 from "/images/hero/hero-2.webp";
-import hero3 from "/images/hero/hero-3.jpeg";
+// import hero2 from "/images/hero/hero-2.webp";
+// import hero3 from "/images/hero/hero-3.jpeg";
 import { useTranslation } from "react-i18next";
 
-const images = [hero1, hero2, hero3];
+const images = [hero];
 const slideInterval = 6000; // 6 seconds
 
 const HeroSection = () => {
@@ -44,25 +45,28 @@ const HeroSection = () => {
             ))}
 
             {/* Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/40 z-10"></div>
+            {/* <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/40 z-10"></div> */}
 
             {/* Content */}
-            <div className="relative z-20 max-w-4xl px-6">
-                <h1 className="text-5xl md:text-7xl font-extrabold mb-6 text-primaryGold-600 drop-shadow-lg">
-                    {t("hero_title") || "Your Trusted Legal Partner"}
-                </h1>
-                <p className="text-xl md:text-2xl mb-10 drop-shadow-md max-w-xl mx-auto">
-                    {t("hero_subtitle") ||
-                        "Protecting your rights with experience, integrity, and results."}
-                </p>
-                <Link
-                    to="/about"
-                    className="relative inline-block px-12 py-4 font-bold text-primaryBlue bg-gradient-to-r from-primaryGold via-yellow-400 to-primaryGold rounded-full shadow-lg overflow-hidden transition-transform transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-primaryGold focus:ring-offset-2"
-                >
-                    <span className="relative">{t("hero_cta") || "Learn More About Us"}</span>
-                    {/* Animated shine effect */}
-                    <span className="absolute top-0 left-0 w-16 h-full bg-white opacity-20 blur-xl rotate-45 translate-x-[-100%] animate-shine"></span>
-                </Link>
+            <div className="relative max-w-4xl px-6">
+                {/* Blurred background layer */}
+                <div className="bg-white/10 backdrop-blur-md rounded-3xl py-10">
+
+                    <h1 className="text-5xl md:text-7xl font-extrabold mb-6 text-primaryGold-600 drop-shadow-lg relative">
+                        {t("hero_title") || "Your Trusted Legal Partner"}
+                    </h1>
+                    <p className="text-xl md:text-2xl mb-10 drop-shadow-md max-w-xl mx-auto relative">
+                        {t("hero_subtitle") || "Protecting your rights with experience, integrity, and results."}
+                    </p>
+                    <Link
+                        to="/about"
+                        className="relative inline-block px-12 py-4 font-bold text-primaryBlue bg-gradient-to-r from-primaryGold via-yellow-400 to-primaryGold rounded-full shadow-lg overflow-hidden transition-transform transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-primaryGold focus:ring-offset-2"
+                    >
+                        <span className="relative">{t("hero_cta") || "Learn More About Us"}</span>
+                        {/* Animated shine effect */}
+                        <span className="absolute top-0 left-0 w-16 h-full bg-white opacity-20 blur-xl rotate-45 translate-x-[-100%] animate-shine"></span>
+                    </Link>
+                </div>
             </div>
 
             {/* Progress Bar at bottom */}

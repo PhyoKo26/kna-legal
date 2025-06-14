@@ -90,7 +90,7 @@ const Services = () => (
         {/* Why Choose Us */}
         <section className="mb-16">
             <h3 className="text-3xl font-bold mb-8 text-center text-primaryBlue-900">
-                Why Choose <span className="text-primaryBlue-600">K&amp;A Law Firm</span>?
+                Why Choose <span className="text-primaryBlue-600">K&amp;A Legal</span>?
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
                 {whyChooseUs.map((item, idx) => (
