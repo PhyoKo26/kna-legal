@@ -1,5 +1,5 @@
 import React from "react";
-import { FaBalanceScale, FaHandshake, FaLightbulb, FaUserShield, FaBuilding, FaGavel, FaLandmark, FaUniversity } from "react-icons/fa";
+import { FaAward, FaHandshake, FaLightbulb, FaUserShield, FaBuilding, FaGavel, FaGlobeAsia, FaHouseUser, FaMoneyBillWave } from "react-icons/fa";
 
 const values = [
     {
@@ -8,7 +8,7 @@ const values = [
         desc: "We uphold the highest ethical standards in every aspect of our work.",
     },
     {
-        icon: <FaBalanceScale className="text-primaryGold text-3xl mb-2" />,
+        icon: <FaAward className="text-primaryGold text-3xl mb-2" />,
         title: "Excellence",
         desc: "We strive for legal precision and strategic insight in all our services.",
     },
@@ -31,7 +31,7 @@ const expertise = [
         desc: "Structuring, mergers and acquisitions, joint ventures, and corporate governance.",
     },
     {
-        icon: <FaLandmark className="text-primaryBlue-700 text-2xl mb-2" />,
+        icon: <FaGlobeAsia className="text-primaryBlue-700 text-2xl mb-2" />,
         title: "Foreign Investment Advisory",
         desc: "Guiding international clients through Myanmar’s regulatory landscape.",
     },
@@ -46,12 +46,12 @@ const expertise = [
         desc: "Representing clients in litigation, arbitration, and alternative dispute resolution.",
     },
     {
-        icon: <FaUniversity className="text-primaryBlue-700 text-2xl mb-2" />,
+        icon: <FaHouseUser className="text-primaryBlue-700 text-2xl mb-2" />,
         title: "Real Estate & Infrastructure",
         desc: "Advising on property transactions, development projects, and land use regulations.",
     },
     {
-        icon: <FaBalanceScale className="text-primaryBlue-700 text-2xl mb-2" />,
+        icon: <FaMoneyBillWave className="text-primaryBlue-700 text-2xl mb-2" />,
         title: "Banking & Finance",
         desc: "Supporting financial institutions and borrowers with transactional and regulatory matters.",
     },
