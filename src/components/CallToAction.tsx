@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 
 const CallToAction = () => {
     const { t } = useTranslation();
@@ -11,12 +12,12 @@ const CallToAction = () => {
             <p className="text-lg mb-8 max-w-xl mx-auto">
                 {t("call_to_action_desp") || `Contact K&A Legal today for a free consultation and personalized legal advice.`}
             </p>
-            <a
-                href="/contact"
+            <Link
+                to="/contact"
                 className="inline-block bg-primaryGold text-primaryBlue-900 font-semibold px-10 py-4 rounded-full shadow-lg hover:bg-primaryGold-700 transition"
             >
                 {t("call_to_action_btn") || "Book a Consultation"}
-            </a>
+            </Link>
         </section>
     )
 };
