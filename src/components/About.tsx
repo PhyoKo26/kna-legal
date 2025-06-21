@@ -5,14 +5,22 @@ const AboutUs = () => (
     <section className="max-w-7xl mx-auto px-6 py-20 flex flex-col lg:flex-row items-center gap-12">
         {/* Left content with glassmorphism */}
         <div className="lg:w-1/2 flex flex-col items-center justify-center">
-            <img
-                src="https://images.unsplash.com/photo-1556742400-b5c3a1c7a9a9?auto=format&fit=crop&w=600&q=80"
-                alt="Law firm illustration"
+            {/* <img
+                src="/images/logo.png"
+                alt="K & A"
                 className="rounded-3xl shadow-2xl max-w-full h-auto object-cover transform transition-transform duration-500 hover:scale-105"
-            />
-            {/* <span className="mt-6 text-3xl font-bold text-primaryBlue text-center">
-                K &amp; A Legal Alliance Limited
-            </span> */}
+            /> */}
+            <div className="w-3/4 sm:w-1/2 aspect-square">
+                <video
+                    src="/images/kna-logo.mp4"
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    className="rounded-3xl shadow-2xl w-full h-full object-cover"
+                    aria-label="K & A"
+                />
+            </div>
             <span className="mt-6 text-3xl font-bold text-center bg-gradient-to-r from-primaryGold to-primaryBlue bg-clip-text text-transparent">
                 K &amp; A Legal Alliance
             </span>
