@@ -1,15 +1,16 @@
 import { Link, type RouteObject } from "react-router-dom";
 import Home from "./pages/Home";
 import About from "./pages/About";
-import Services from "./pages/Services";
-import ServiceDetail from "./pages/ServiceDetail";
-import Team from "./pages/Team";
+import Services from "./pages/Expertises";
+import ServiceDetail from "./pages/ExpertiseDetail";
+import Team from "./pages/Professional";
 import Contact from "./pages/Contact";
 // import FAQ from "./pages/FAQ";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Terms from "./pages/Terms";
 import { FaExclamationTriangle } from "react-icons/fa";
 import { useTranslation } from "react-i18next";
+import Publication from "./pages/Publication";
 
 const NotFound = () => {
     const { t } = useTranslation();
@@ -41,9 +42,10 @@ const NotFound = () => {
 export const routes: RouteObject[] = [
     { path: "/", element: <Home /> },
     { path: "/about", element: <About /> },
-    { path: "/services", element: <Services /> },
-    { path: "/services/:id", element: <ServiceDetail /> },
-    { path: "/team", element: <Team /> },
+    { path: "/expertises", element: <Services /> },
+    { path: "/expertises/:id", element: <ServiceDetail /> },
+    { path: "/professional", element: <Team /> },
+    { path: "/publication", element: <Publication /> },
     { path: "/contact", element: <Contact /> },
     // { path: "/faq", element: <FAQ /> },
     { path: "/privacy-policy", element: <PrivacyPolicy /> },

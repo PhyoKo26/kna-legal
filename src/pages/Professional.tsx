@@ -68,42 +68,42 @@ const team = [
         linkedin: "https://linkedin.com/in/janedoe",
         facebook: "https://facebook.com/janedoe",
     },
-    {
-        name: "Emily Clark",
-        title: "Senior Counsel",
-        experience: 12,
-        practiceAreas: ["Corporate Law", "Mergers & Acquisitions"],
-        notableCases: [
-            "Led merger negotiations for Fortune 500 company",
-            "Advised on international corporate compliance",
-        ],
-        certifications: ["Bar Admission - NY", "Certified Corporate Lawyer"],
-        awards: ["Corporate Excellence Award 2022"],
-        testimonials: [
-            {
-                quote:
-                    "Emily’s strategic advice was invaluable to our business success.",
-                client: "Global Tech Inc.",
-            },
-        ],
-        media: [
-            {
-                type: "Article",
-                title: "Navigating M&A in a Global Market",
-                url: "#",
-            },
-            {
-                type: "Speaking Engagement",
-                title: "Panelist at International Business Law Summit 2023",
-                url: "#",
-            },
-        ],
-        img: "/images/team/member-3.jpg",
-        phone: "+1 (555) 123-4567",
-        email: "jane.doe@example.com",
-        linkedin: "https://linkedin.com/in/janedoe",
-        facebook: "https://facebook.com/janedoe",
-    },
+    // {
+    //     name: "Emily Clark",
+    //     title: "Senior Counsel",
+    //     experience: 12,
+    //     practiceAreas: ["Corporate Law", "Mergers & Acquisitions"],
+    //     notableCases: [
+    //         "Led merger negotiations for Fortune 500 company",
+    //         "Advised on international corporate compliance",
+    //     ],
+    //     certifications: ["Bar Admission - NY", "Certified Corporate Lawyer"],
+    //     awards: ["Corporate Excellence Award 2022"],
+    //     testimonials: [
+    //         {
+    //             quote:
+    //                 "Emily’s strategic advice was invaluable to our business success.",
+    //             client: "Global Tech Inc.",
+    //         },
+    //     ],
+    //     media: [
+    //         {
+    //             type: "Article",
+    //             title: "Navigating M&A in a Global Market",
+    //             url: "#",
+    //         },
+    //         {
+    //             type: "Speaking Engagement",
+    //             title: "Panelist at International Business Law Summit 2023",
+    //             url: "#",
+    //         },
+    //     ],
+    //     img: "/images/team/member-3.jpg",
+    //     phone: "+1 (555) 123-4567",
+    //     email: "jane.doe@example.com",
+    //     linkedin: "https://linkedin.com/in/janedoe",
+    //     facebook: "https://facebook.com/janedoe",
+    // },
 ];
 
 const SectionTitle = ({ icon, children }: { icon: React.ReactNode; children: React.ReactNode }) => (
@@ -115,7 +115,7 @@ const SectionTitle = ({ icon, children }: { icon: React.ReactNode; children: Rea
 
 const TeamPortfolio = () => (
     <main className="max-w-7xl mx-auto py-20 px-6 space-y-20">
-        <h2 className="text-5xl font-extrabold text-center text-primaryBlue-900 mb-16">Meet Our Team</h2>
+        <h2 className="text-5xl font-extrabold text-center text-primaryBlue-900 mb-16">Meet Our Professional</h2>
 
         {team.map((member) => (
             <div

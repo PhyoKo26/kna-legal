@@ -1,5 +1,15 @@
 import React from "react";
-import { FaAward, FaHandshake, FaLightbulb, FaUserShield, FaBuilding, FaGavel, FaGlobeAsia, FaHouseUser, FaMoneyBillWave } from "react-icons/fa";
+import {
+    FaAward,
+    FaHandshake,
+    FaLightbulb,
+    FaUserShield,
+    // FaBuilding,
+    // FaGavel,
+    // FaGlobeAsia,
+    // FaHouseUser,
+    // FaMoneyBillWave
+} from "react-icons/fa";
 
 const values = [
     {
@@ -24,38 +34,38 @@ const values = [
     },
 ];
 
-const expertise = [
-    {
-        icon: <FaBuilding className="text-primaryBlue-700 text-2xl mb-2" />,
-        title: "Corporate & Commercial Law",
-        desc: "Structuring, mergers and acquisitions, joint ventures, and corporate governance.",
-    },
-    {
-        icon: <FaGlobeAsia className="text-primaryBlue-700 text-2xl mb-2" />,
-        title: "Foreign Investment Advisory",
-        desc: "Guiding international clients through Myanmar’s regulatory landscape.",
-    },
-    {
-        icon: <FaUserShield className="text-primaryBlue-700 text-2xl mb-2" />,
-        title: "Regulatory Compliance",
-        desc: "Ensuring businesses meet local and international legal standards.",
-    },
-    {
-        icon: <FaGavel className="text-primaryBlue-700 text-2xl mb-2" />,
-        title: "Dispute Resolution",
-        desc: "Representing clients in litigation, arbitration, and alternative dispute resolution.",
-    },
-    {
-        icon: <FaHouseUser className="text-primaryBlue-700 text-2xl mb-2" />,
-        title: "Real Estate & Infrastructure",
-        desc: "Advising on property transactions, development projects, and land use regulations.",
-    },
-    {
-        icon: <FaMoneyBillWave className="text-primaryBlue-700 text-2xl mb-2" />,
-        title: "Banking & Finance",
-        desc: "Supporting financial institutions and borrowers with transactional and regulatory matters.",
-    },
-];
+// const expertise = [
+//     {
+//         icon: <FaBuilding className="text-primaryBlue-700 text-2xl mb-2" />,
+//         title: "Corporate & Commercial Law",
+//         desc: "Structuring, mergers and acquisitions, joint ventures, and corporate governance.",
+//     },
+//     {
+//         icon: <FaGlobeAsia className="text-primaryBlue-700 text-2xl mb-2" />,
+//         title: "Foreign Investment Advisory",
+//         desc: "Guiding international clients through Myanmar’s regulatory landscape.",
+//     },
+//     {
+//         icon: <FaUserShield className="text-primaryBlue-700 text-2xl mb-2" />,
+//         title: "Regulatory Compliance",
+//         desc: "Ensuring businesses meet local and international legal standards.",
+//     },
+//     {
+//         icon: <FaGavel className="text-primaryBlue-700 text-2xl mb-2" />,
+//         title: "Dispute Resolution",
+//         desc: "Representing clients in litigation, arbitration, and alternative dispute resolution.",
+//     },
+//     {
+//         icon: <FaHouseUser className="text-primaryBlue-700 text-2xl mb-2" />,
+//         title: "Real Estate & Infrastructure",
+//         desc: "Advising on property transactions, development projects, and land use regulations.",
+//     },
+//     {
+//         icon: <FaMoneyBillWave className="text-primaryBlue-700 text-2xl mb-2" />,
+//         title: "Banking & Finance",
+//         desc: "Supporting financial institutions and borrowers with transactional and regulatory matters.",
+//     },
+// ];
 
 const About: React.FC = () => (
     <main className="max-w-5xl mx-auto py-16 px-6 sm:px-12">
@@ -113,7 +123,7 @@ const About: React.FC = () => (
         </section>
 
         {/* Expertise */}
-        <section className="mb-20 max-w-5xl mx-auto">
+        {/* <section className="mb-20 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold mb-8 text-center text-primaryBlue-900">Our Expertise</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 text-primaryBlue-700">
                 {expertise.map((area) => (
@@ -124,15 +134,15 @@ const About: React.FC = () => (
                     </div>
                 ))}
             </div>
-        </section>
+        </section> */}
 
         {/* Why Choose Us */}
-        <section className="mb-20 max-w-3xl mx-auto text-center bg-gradient-to-r from-primaryGold/10 via-white to-primaryBlue-50 rounded-xl p-10 shadow-lg">
+        {/* <section className="mb-20 max-w-3xl mx-auto text-center bg-gradient-to-r from-primaryGold/10 via-white to-primaryBlue-50 rounded-xl p-10 shadow-lg">
             <h2 className="text-3xl font-bold mb-6 text-primaryBlue-900">Why Choose Us?</h2>
             <p className="text-primaryBlue-700 text-lg leading-relaxed">
                 At <span className="font-semibold text-primaryGold">K &amp; A Legal Alliance</span>, we combine global experience with local expertise to deliver legal solutions that are both practical and strategic. Our team is dedicated to building long-term relationships based on trust, transparency, and results. Whether you're a multinational corporation entering the Myanmar market or a local enterprise seeking legal clarity, we are here to guide you every step of the way.
             </p>
-        </section>
+        </section> */}
     </main>
 );
 

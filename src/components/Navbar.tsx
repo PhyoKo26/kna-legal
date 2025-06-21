@@ -1,33 +1,34 @@
 import React, { useState } from "react";
 import { NavLink } from "react-router-dom";
-import { useTranslation } from "react-i18next";
-import CustomSelect from "./CustomSelect"; // Make sure this path is correct
+// import { useTranslation } from "react-i18next";
+// import CustomSelect from "./CustomSelect"; // Make sure this path is correct
 
 const navLinks = [
     { to: "/", label: "Home" },
     { to: "/about", label: "About Us" },
-    { to: "/services", label: "Services" },
-    { to: "/team", label: "Our Team" },
+    { to: "/expertises", label: "Expertises" },
+    { to: "/professional", label: "Professional" },
+    { to: "/publication", label: "Publication" },
     { to: "/contact", label: "Contact" },
     // { to: "/faq", label: "FAQ" },
 ];
 
-const languages = [
-    { value: "en", label: "English" },
-    { value: "jp", label: "日本語" },
-    { value: "my", label: "မြန်မာ" },
-];
+// const languages = [
+//     { value: "en", label: "English" },
+//     { value: "jp", label: "日本語" },
+//     { value: "my", label: "မြန်မာ" },
+// ];
 
 const Navbar: React.FC = () => {
     const [menuOpen, setMenuOpen] = useState(false);
-    const { i18n } = useTranslation();
-    const currentLanguage = i18n.language || "en";
-    const [selectedLang, setSelectedLang] = useState(currentLanguage);
+    // const { i18n } = useTranslation();
+    // const currentLanguage = i18n.language || "en";
+    // const [selectedLang, setSelectedLang] = useState(currentLanguage);
 
-    const changeLanguage = (code: string) => {
-        setSelectedLang(code);
-        i18n.changeLanguage(code);
-    };
+    // const changeLanguage = (code: string) => {
+    //     setSelectedLang(code);
+    //     i18n.changeLanguage(code);
+    // };
 
     return (
         <nav className="bg-primaryBlue-900 shadow-md sticky top-0 z-50">
@@ -61,25 +62,25 @@ const Navbar: React.FC = () => {
                         ))}
 
                         {/* Desktop Language Selector */}
-                        <CustomSelect
+                        {/* <CustomSelect
                             options={languages}
                             selected={selectedLang}
                             onChange={changeLanguage}
                             placeholder={"English"}
                             // className="text-primaryGold"
-                        />
+                        /> */}
                     </div>
 
                     {/* Mobile Hamburger */}
                     <div className="lg:hidden flex items-center space-x-4 text-primaryGold">
                         {/* Mobile Language Selector */}
-                        <CustomSelect
+                        {/* <CustomSelect
                             options={languages}
                             selected={selectedLang}
                             onChange={changeLanguage}
                             placeholder={"English"}
                             // className="text-primaryGold"
-                        />
+                        /> */}
 
                         <button
                             onClick={() => setMenuOpen(!menuOpen)}

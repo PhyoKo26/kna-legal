@@ -86,7 +86,7 @@ const Contact: React.FC = () => {
     };
 
     return (
-        <main className="max-w-3xl mx-auto py-16 px-6 sm:px-12 bg-white rounded-lg shadow-lg">
+        <main className="max-w-3xl mx-auto py-16 px-6 sm:px-12 bg-gradient-to-br from-primaryGold-50 via-white/30 to-primaryBlue-50 rounded-lg">
             <Toaster position="top-center" />
             <h2 className="text-4xl font-extrabold mb-10 text-center text-primaryBlue-900">
                 Contact Us
@@ -107,7 +107,7 @@ const Contact: React.FC = () => {
                         type="text"
                         value={formData.name}
                         onChange={handleChange}
-                        placeholder="John Doe"
+                        placeholder="Mg Mg"
                         className={`w-full rounded-md border px-4 py-3 text-primaryBlue-900 placeholder-primaryBlue-300 focus:outline-none focus:ring-2 transition ${errors.name && submitted
                             ? "border-primaryGold focus:ring-primaryGold"
                             : "border-primaryBlue-200 focus:ring-primaryBlue-500"
@@ -140,7 +140,7 @@ const Contact: React.FC = () => {
                         type="email"
                         value={formData.email}
                         onChange={handleChange}
-                        placeholder="john@example.com"
+                        placeholder="mgmg@gmail.com"
                         className={`w-full rounded-md border px-4 py-3 text-primaryBlue-900 placeholder-primaryBlue-300 focus:outline-none focus:ring-2 transition ${errors.email && submitted
                             ? "border-primaryGold focus:ring-primaryGold"
                             : "border-primaryBlue-200 focus:ring-primaryBlue-500"
@@ -173,7 +173,7 @@ const Contact: React.FC = () => {
                         type="tel"
                         value={formData.phone}
                         onChange={handleChange}
-                        placeholder="+1 (234) 567-890"
+                        placeholder="+95 9 123456789"
                         className={`w-full rounded-md border px-4 py-3 text-primaryBlue-900 placeholder-primaryBlue-300 focus:outline-none focus:ring-2 transition ${errors.phone && submitted
                             ? "border-primaryGold focus:ring-primaryGold"
                             : "border-primaryBlue-200 focus:ring-primaryBlue-500"
