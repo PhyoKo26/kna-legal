@@ -1,154 +1,68 @@
-// import { Link } from "react-router-dom";
 import {
-    FaUserShield,
     FaBuilding,
     FaGlobeAsia,
-    FaGavel,
-    FaHouseUser,
-    FaMoneyBillWave,
-    // FaBalanceScale,
-    // FaHandshake,
-    // FaAward,
-    // FaUserFriends,
-    // FaShieldAlt,
-    // FaLightbulb,
+    FaHandHoldingUsd,
+    FaHandshake,
+    FaClipboardCheck,
+    FaUserTie,
+    FaPeace,
 } from "react-icons/fa";
-
-// const services = [
-//     {
-//         id: "criminal-defense",
-//         name: "Criminal Defense",
-//         icon: <FaUserShield className="text-4xl text-primaryGold-600 mb-4" />,
-//         details:
-//             "Aggressive defense for all criminal charges, from investigation to trial. We protect your rights and fight for your freedom.",
-//     },
-//     {
-//         id: "family-law",
-//         name: "Family Law",
-//         icon: <FaBalanceScale className="text-4xl text-primaryGold-600 mb-4" />,
-//         details:
-//             "Compassionate guidance for divorce, child custody, adoption, and all family matters. Your family's well-being is our priority.",
-//     },
-//     {
-//         id: "corporate-law",
-//         name: "Corporate Law",
-//         icon: <FaBuilding className="text-4xl text-primaryGold-600 mb-4" />,
-//         details:
-//             "Comprehensive business counsel, including contracts, compliance, mergers & acquisitions, and dispute resolution.",
-//     },
-//     {
-//         id: "mediation",
-//         name: "Mediation & Arbitration",
-//         icon: <FaHandshake className="text-4xl text-primaryGold-600 mb-4" />,
-//         details:
-//             "Efficient, confidential alternative dispute resolution to help you avoid lengthy court battles.",
-//     },
-// ];
 
 const expertise = [
     {
-        icon: <FaBuilding className="text-primaryGold-600 text-2xl mb-2" />,
-        title: "Corporate & Commercial Law",
-        desc: "Structuring, mergers and acquisitions, joint ventures, and corporate governance.",
+        icon: <FaBuilding className="text-primaryGold-600 text-4xl mb-2" />,
+        title: "General Corporate",
+        desc: "We offer all aspects of corporate legal assistance in Myanmar combined with international standard practices for investors and companies doing business in Myanmar, including business formation, structuring, company incorporation, joint ventures, and overseas corporation setups. We assist with governance frameworks, board structures, shareholder agreements, and internal policies aligned with local laws and international best practices.",
     },
     {
-        icon: <FaGlobeAsia className="text-primaryGold-600 text-2xl mb-2" />,
-        title: "Foreign Investment Advisory",
-        desc: "Guiding international clients through Myanmar’s regulatory landscape.",
+        icon: <FaGlobeAsia className="text-primaryGold-600 text-4xl mb-2" />,
+        title: "Cross-Border Transactions",
+        desc: "Specializing in complex cross-border transactions involving Myanmar and international jurisdictions, our team combines deep local legal knowledge with international transactional expertise to support foreign investors, multinational corporations, and local businesses engaged in global activities.",
     },
     {
-        icon: <FaUserShield className="text-primaryGold-600 text-2xl mb-2" />,
+        icon: <FaHandHoldingUsd className="text-primaryGold-600 text-4xl mb-2" />,
+        title: "Foreign Direct Investment (FDI)",
+        desc: "We assist international investors in structuring and executing investments in Myanmar, including obtaining approvals from the Myanmar Investment Commission (MIC), Special Economic Zone Management Committee, and other regulatory bodies. We also advise on investor exit approvals and assist with negotiation and documentation.",
+    },
+    {
+        icon: <FaHandshake className="text-primaryGold-600 text-4xl mb-2" />,
+        title: "Mergers and Acquisitions (M&A)",
+        desc: "Providing comprehensive legal support for cross-border and domestic M&A transactions, including legal due diligence, transaction structuring, contract negotiation, and post-transaction integration, leveraging our extensive experience.",
+    },
+    {
+        icon: <FaClipboardCheck className="text-primaryGold-600 text-4xl mb-2" />,
         title: "Regulatory Compliance",
-        desc: "Ensuring businesses meet local and international legal standards.",
+        desc: "Offering advisory services to help businesses maintain full compliance with Myanmar’s regulatory framework, including obtaining licenses and permits, corporate governance, reporting obligations, and industry-specific regulations.",
     },
     {
-        icon: <FaGavel className="text-primaryGold-600 text-2xl mb-2" />,
+        icon: <FaUserTie className="text-primaryGold-600 text-4xl mb-2" />,
+        title: "Employment",
+        desc: "Providing legal support on employment and labor law matters, including drafting contracts, advising on workplace policies, ensuring labor regulation compliance, and assisting with disputes and terminations to maintain fair and lawful workplace practices.",
+    },
+    {
+        icon: <FaPeace className="text-primaryGold-600 text-4xl mb-2" />,
         title: "Dispute Resolution",
-        desc: "Representing clients in litigation, arbitration, and alternative dispute resolution.",
-    },
-    {
-        icon: <FaHouseUser className="text-primaryGold-600 text-2xl mb-2" />,
-        title: "Real Estate & Infrastructure",
-        desc: "Advising on property transactions, development projects, and land use regulations.",
-    },
-    {
-        icon: <FaMoneyBillWave className="text-primaryGold-600 text-2xl mb-2" />,
-        title: "Banking & Finance",
-        desc: "Supporting financial institutions and borrowers with transactional and regulatory matters.",
+        desc: "Helping clients resolve legal disputes efficiently through negotiation, mediation, and litigation. We provide strategic advice and representation in commercial, corporate, employment, and regulatory disputes, acting as a bridge between foreign investors and local litigators to meet international standards.",
     },
 ];
-
-// const whyChooseUs = [
-//     {
-//         icon: <FaAward className="text-3xl text-primaryGold-400 mb-2" />,
-//         title: "Award-Winning Expertise",
-//         desc: "Recognized for legal excellence and outstanding results.",
-//     },
-//     {
-//         icon: <FaUserFriends className="text-3xl text-primaryGold-600 mb-2" />,
-//         title: "Client-First Philosophy",
-//         desc: "We listen, understand, and tailor our approach to your needs.",
-//     },
-//     {
-//         icon: <FaShieldAlt className="text-3xl text-primaryGold-700 mb-2" />,
-//         title: "Integrity & Trust",
-//         desc: "Honest advice and transparent communication at every step.",
-//     },
-//     {
-//         icon: <FaLightbulb className="text-3xl text-primaryGold-400 mb-2" />,
-//         title: "Innovative Solutions",
-//         desc: "Creative strategies and modern legal technology for your advantage.",
-//     },
-// ];
 
 const Services = () => (
     <main className="max-w-6xl mx-auto py-16 px-4 sm:px-8">
         <h2 className="text-4xl font-extrabold mb-10 text-center text-primaryBlue-900">
-            Our Expertises
+            Our Expertise
         </h2>
-
-        {/* Service Cards */}
-        {/* <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-            {services.map((s) => (
-                <Link
-                    key={s.id}
-                    to={`/expertises/${s.id}`}
-                    className="group bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow p-8 flex flex-col items-center text-center cursor-pointer border border-transparent hover:border-primaryGold-600 transform hover:-translate-y-1 transition-all"
-                >
-                    {s.icon}
-                    <div className="text-2xl font-semibold text-primaryGold group-hover:text-primaryGold-600 mb-2 transition">
-                        {s.name}
-                    </div>
-                    <p className="text-primaryBlue-700">{s.details}</p>
-                </Link>
-            ))}
-        </div> */}
-
-        {/* Why Choose Us */}
-        {/* <section className="mb-16">
-            <h3 className="text-3xl font-bold mb-8 text-center text-primaryBlue-900">
-                Why Choose <span className="text-primaryBlue-600">K&amp;A Legal</span>?
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
-                {whyChooseUs.map((item, idx) => (
-                    <div
-                        key={idx}
-                        className="bg-primaryBlue-50 rounded-xl shadow-md p-8 flex flex-col items-center text-center hover:bg-primaryBlue-100 transition"
-                    >
-                        {item.icon}
-                        <div className="text-lg font-bold text-primaryBlue-900 mb-2">{item.title}</div>
-                        <p className="text-primaryBlue-700">{item.desc}</p>
-                    </div>
-                ))}
-            </div>
-        </section> */}
 
         <section className="mb-20 max-w-5xl mx-auto">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 text-primaryBlue-700">
                 {expertise.map((area) => (
-                    <div key={area.title} className="bg-primaryBlue-50 p-6 rounded-lg shadow-md hover:scale-105 transition-transform flex flex-col items-center">
+                    <div
+                        key={area.title}
+                        className="bg-primaryBlue-50 p-6 rounded-lg shadow-md hover:scale-105 transition-transform flex flex-col items-center"
+                    >
                         {area.icon}
-                        <h3 className="text-xl font-semibold text-primaryGold-600 mb-2">{area.title}</h3>
+                        <h3 className="text-xl font-semibold text-primaryGold-600 mb-2 text-center">
+                            {area.title}
+                        </h3>
                         <p className="text-center">{area.desc}</p>
                     </div>
                 ))}

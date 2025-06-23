@@ -2,11 +2,11 @@ import { useState, useEffect, useRef } from "react";
 // import { Link } from "react-router-dom";
 import hero from "/images/hero/hero.jpg";
 // import hero1 from "/images/hero/hero-1.webp";
-import hero2 from "/images/hero/hero-2.webp";
+// import hero2 from "/images/hero/hero-2.webp";
 // import hero3 from "/images/hero/hero-3.jpeg";
 // import { useTranslation } from "react-i18next";
 
-const images = [hero, hero2];
+const images = [hero];
 const slideInterval = 6000; // 6 seconds
 
 const HeroSection = () => {

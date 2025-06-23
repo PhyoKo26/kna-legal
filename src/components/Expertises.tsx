@@ -3,30 +3,31 @@ import { Link } from "react-router-dom";
 import {
     FaBuilding,
     FaGlobeAsia,
-    FaUserShield,
     FaLightbulb,
+    FaHandHoldingUsd,
 } from "react-icons/fa";
 
 const expertise = [
     {
-        id: "corporate-commercial-law",
-        icon: <FaBuilding className="text-primaryGold-600 text-3xl mb-3" />,
-        title: "Corporate & Commercial Law",
-        desc: "Structuring, mergers and acquisitions, joint ventures, and corporate governance.",
+        id: 1,
+        icon: <FaBuilding className="text-primaryGold-600 text-4xl mb-2" />,
+        title: "Corporate Services",
+        desc: "End-to-end legal support for business formation, governance, and compliance in Myanmar."
     },
     {
-        id: "foreign-investment-advisory",
-        icon: <FaGlobeAsia className="text-primaryGold-600 text-3xl mb-3" />,
-        title: "Foreign Investment Advisory",
-        desc: "Guiding international clients through Myanmar’s regulatory landscape.",
+        id: 2,
+        icon: <FaGlobeAsia className="text-primaryGold-600 text-4xl mb-2" />,
+        title: "Cross-Border Deals",
+        desc: "Seamless international transactions with Myanmar-local expertise."
     },
     {
-        id: "regulatory-compliance",
-        icon: <FaUserShield className="text-primaryGold-600 text-3xl mb-3" />,
-        title: "Regulatory Compliance",
-        desc: "Ensuring businesses meet local and international legal standards.",
-    },
+        id: 3,
+        icon: <FaHandHoldingUsd className="text-primaryGold-600 text-4xl mb-2" />,
+        title: "FDI Support",
+        desc: "Full-cycle investment assistance including MIC approvals and documentation."
+    }
 ];
+
 
 const Expertise: React.FC = () => (
     <section className="max-w-6xl mx-auto py-16 px-4 sm:px-8">
@@ -48,7 +49,7 @@ const Expertise: React.FC = () => (
 
             {/* CTA Card */}
             <Link
-                to="/expertises"
+                to="/expertise"
                 className="relative bg-gradient-to-br from-primaryGold-200 via-white/80 to-primaryBlue-100 rounded-2xl shadow-xl flex flex-col items-center justify-center text-center p-8 hover:scale-105 transform transition-all duration-300 border-2 border-dashed border-primaryGold-400 overflow-hidden group"
                 aria-label="See All Expertises"
             >

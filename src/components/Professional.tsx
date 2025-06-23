@@ -1,27 +1,29 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
+const yearsSince = (startYear: number) => new Date().getFullYear() - startYear;
+
 const team = [
     {
-        name: "Jane Doe",
-        title: "Partner",
-        experience: 15,
+        name: "Kyi Chan Nyein",
+        title: "Managing Partner",
+        experience: yearsSince(2005),
         practiceAreas: ["Criminal Law", "Civil Rights"],
-        img: "/images/team/member-1.jpg",
+        img: "/images/team/kyi-chan-nyein.jpg",
     },
     {
-        name: "John Smith",
-        title: "Associate",
-        experience: 7,
+        name: "Saw Nyan Htun",
+        title: "Partner",
+        experience: yearsSince(2012),
         practiceAreas: ["Family Law", "Estate Planning"],
-        img: "/images/team/member-2.jpg",
+        img: "/images/team/saw-nyan-htun.jpg",
     },
 ];
 
 const Professional: React.FC = () => (
     <section className="max-w-5xl mx-auto pb-20 px-4 sm:px-8">
         <h2 className="text-4xl font-extrabold text-primaryBlue-900 mb-12 text-center">
-            Professional
+            Professionals
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
             {team.map((member) => (
@@ -43,15 +45,15 @@ const Professional: React.FC = () => (
                     <p className="text-primaryBlue-700 text-sm mt-2 z-10">
                         {member.experience} years experience
                     </p>
-                    <p className="text-primaryBlue-700 text-sm mt-1 z-10">
+                    {/* <p className="text-primaryBlue-700 text-sm mt-1 z-10">
                         <strong>Practice Areas:</strong> {member.practiceAreas.join(", ")}
-                    </p>
+                    </p> */}
                 </div>
             ))}
 
             {/* Innovative CTA Card */}
             <Link
-                to="/professional"
+                to="/professionals"
                 className="relative bg-gradient-to-br from-primaryGold-200 via-primaryBlue-50 to-primaryBlue-200 rounded-3xl shadow-2xl flex flex-col items-center justify-center text-center p-8 hover:scale-105 transform transition-all duration-500 border-2 border-dashed border-primaryGold-400 overflow-hidden group"
                 aria-label="See Full Team"
             >

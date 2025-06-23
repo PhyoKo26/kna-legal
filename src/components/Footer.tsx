@@ -14,7 +14,7 @@ const Footer: React.FC = () => {
             <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
                 {/* Contact Info */}
                 <div>
-                    <h3 className="text-xl font-semibold mb-4 text-primaryGold">Contact Us</h3>
+                    <h3 className="text-xl font-semibold mb-4 text-primaryGold">Contact Information</h3>
                     <address className="not-italic space-y-4 text-primaryGold">
                         <p className="flex items-center space-x-3">
                             <span>

@@ -6,8 +6,8 @@ import { NavLink, useLocation } from "react-router-dom";
 const navLinks = [
     { to: "/", label: "Home" },
     { to: "/about", label: "About Us" },
-    { to: "/expertises", label: "Expertises" },
-    { to: "/professional", label: "Professional" },
+    { to: "/expertise", label: "Expertise" },
+    { to: "/professionals", label: "Professionals" },
     { to: "/publication", label: "Publication" },
     { to: "/contact", label: "Contact" },
     // { to: "/faq", label: "FAQ" },
@@ -22,8 +22,8 @@ const navLinks = [
 const pageTitles: Record<string, string> = {
     "/": "Home - K & A Legal",
     "/about": "About Us - K & A Legal",
-    "/expertises": "Expertises - K & A Legal",
-    "/professional": "Professional - K & A Legal",
+    "/expertise": "Expertises - K & A Legal",
+    "/professionals": "Professional - K & A Legal",
     "/publication": "Publication - K & A Legal",
     "/contact": "Contact - K & A Legal",
 };

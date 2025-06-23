@@ -42,9 +42,9 @@ const NotFound = () => {
 export const routes: RouteObject[] = [
     { path: "/", element: <Home /> },
     { path: "/about", element: <About /> },
-    { path: "/expertises", element: <Services /> },
-    { path: "/expertises/:id", element: <ServiceDetail /> },
-    { path: "/professional", element: <Team /> },
+    { path: "/expertise", element: <Services /> },
+    { path: "/expertise/:id", element: <ServiceDetail /> },
+    { path: "/professionals", element: <Team /> },
     { path: "/publication", element: <Publication /> },
     { path: "/contact", element: <Contact /> },
     // { path: "/faq", element: <FAQ /> },
