@@ -20,12 +20,12 @@ const navLinks = [
 // ];
 
 const pageTitles: Record<string, string> = {
-    "/": "Home - K & A Legal",
-    "/about": "About Us - K & A Legal",
-    "/expertise": "Expertises - K & A Legal",
-    "/professionals": "Professional - K & A Legal",
-    "/publication": "Publication - K & A Legal",
-    "/contact": "Contact - K & A Legal",
+    "/": "Home - K & A Legal Alliance",
+    "/about": "About Us - K & A Legal Alliance",
+    "/expertise": "Expertises - K & A Legal Alliance",
+    "/professionals": "Professional - K & A Legal Alliance",
+    "/publication": "Publication - K & A Legal Alliance",
+    "/contact": "Contact - K & A Legal Alliance",
 };
 
 const Navbar: React.FC = () => {
@@ -36,7 +36,7 @@ const Navbar: React.FC = () => {
 
     const location = useLocation();
     useEffect(() => {
-        document.title = pageTitles[location.pathname] || "K & A Legal";
+        document.title = pageTitles[location.pathname] || "K & A Legal Alliance";
     }, [location.pathname]);
 
     // const changeLanguage = (code: string) => {
