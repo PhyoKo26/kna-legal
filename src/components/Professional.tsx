@@ -1,24 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-
-const yearsSince = (startYear: number) => new Date().getFullYear() - startYear;
-
-const team = [
-    {
-        name: "Kyi Chan Nyein",
-        title: "Managing Partner",
-        experience: yearsSince(2005),
-        practiceAreas: ["Criminal Law", "Civil Rights"],
-        img: "/images/team/kyi-chan-nyein.jpg",
-    },
-    {
-        name: "Saw Nyan Htun",
-        title: "Partner",
-        experience: yearsSince(2012),
-        practiceAreas: ["Family Law", "Estate Planning"],
-        img: "/images/team/saw-nyan-htun.jpg",
-    },
-];
+import { team } from "../data/professional";
 
 const Professional: React.FC = () => (
     <section className="max-w-5xl mx-auto pb-20 px-4 sm:px-8">
@@ -43,7 +25,7 @@ const Professional: React.FC = () => (
                     <h3 className="text-xl font-bold text-primaryBlue-900 z-10">{member.name}</h3>
                     <p className="text-primaryGold-700 font-semibold z-10">{member.title}</p>
                     <p className="text-primaryBlue-700 text-sm mt-2 z-10">
-                        {member.experience} years experience
+                        {member.expYear} years experience
                     </p>
                     {/* <p className="text-primaryBlue-700 text-sm mt-1 z-10">
                         <strong>Practice Areas:</strong> {member.practiceAreas.join(", ")}

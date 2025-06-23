@@ -63,7 +63,7 @@ const Services = () => (
                         <h3 className="text-xl font-semibold text-primaryGold-600 mb-2 text-center">
                             {area.title}
                         </h3>
-                        <p className="text-center">{area.desc}</p>
+                        <p className="">{area.desc}</p>
                     </div>
                 ))}
             </div>

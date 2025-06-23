@@ -107,7 +107,7 @@ const Contact: React.FC = () => {
                         type="text"
                         value={formData.name}
                         onChange={handleChange}
-                        placeholder="Mg Mg"
+                        // placeholder="Mg Mg"
                         className={`w-full rounded-md border px-4 py-3 text-primaryBlue-900 placeholder-primaryBlue-300 focus:outline-none focus:ring-2 transition ${errors.name && submitted
                             ? "border-primaryGold focus:ring-primaryGold"
                             : "border-primaryBlue-200 focus:ring-primaryBlue-500"
@@ -140,7 +140,7 @@ const Contact: React.FC = () => {
                         type="email"
                         value={formData.email}
                         onChange={handleChange}
-                        placeholder="mgmg@gmail.com"
+                        // placeholder="mgmg@gmail.com"
                         className={`w-full rounded-md border px-4 py-3 text-primaryBlue-900 placeholder-primaryBlue-300 focus:outline-none focus:ring-2 transition ${errors.email && submitted
                             ? "border-primaryGold focus:ring-primaryGold"
                             : "border-primaryBlue-200 focus:ring-primaryBlue-500"
@@ -173,7 +173,7 @@ const Contact: React.FC = () => {
                         type="tel"
                         value={formData.phone}
                         onChange={handleChange}
-                        placeholder="+95 9 123456789"
+                        // placeholder="+95 9 123456789"
                         className={`w-full rounded-md border px-4 py-3 text-primaryBlue-900 placeholder-primaryBlue-300 focus:outline-none focus:ring-2 transition ${errors.phone && submitted
                             ? "border-primaryGold focus:ring-primaryGold"
                             : "border-primaryBlue-200 focus:ring-primaryBlue-500"
@@ -206,7 +206,7 @@ const Contact: React.FC = () => {
                         rows={5}
                         value={formData.message}
                         onChange={handleChange}
-                        placeholder="Write your message here..."
+                        // placeholder="Write your message here..."
                         className={`w-full rounded-md border px-4 py-3 text-primaryBlue-900 placeholder-primaryBlue-300 focus:outline-none focus:ring-2 transition resize-none ${errors.message && submitted
                             ? "border-primaryGold focus:ring-primaryGold"
                             : "border-primaryBlue-200 focus:ring-primaryBlue-500"

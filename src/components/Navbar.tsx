@@ -54,7 +54,7 @@ const Navbar: React.FC = () => {
                         className="text-2xl font-serif font-bold text-primaryGold tracking-wide"
                         onClick={() => setMenuOpen(false)}
                     >
-                        K & A Legal
+                        K & A Legal Alliance
                     </NavLink>
 
                     {/* Desktop Menu */}
