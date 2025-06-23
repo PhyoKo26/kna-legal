@@ -48,7 +48,7 @@ const TeamPortfolio = () => {
                     key={member.name}
                     className="bg-white rounded-3xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow duration-300">
                     <div className="flex flex-col-reverse md:flex-row bg-cover bg-top bg-no-repeat"
-                        // style={{ backgroundImage: isLargeScreen ? `url(${member.bgimg})` : "none" }}
+                        style={{ backgroundImage: isLargeScreen ? "none" : "none" }} // `url(${member.bgimg})`
                         aria-hidden="true"
                     >
                         {/* Details Left */}
