@@ -1,5 +1,5 @@
-import React, { useState } from "react";
-import { NavLink } from "react-router-dom";
+import React, { useState, useEffect } from "react";
+import { NavLink, useLocation } from "react-router-dom";
 // import { useTranslation } from "react-i18next";
 // import CustomSelect from "./CustomSelect"; // Make sure this path is correct
 
@@ -19,11 +19,25 @@ const navLinks = [
 //     { value: "my", label: "မြန်မာ" },
 // ];
 
+const pageTitles: Record<string, string> = {
+    "/": "Home - K & A Legal",
+    "/about": "About Us - K & A Legal",
+    "/expertises": "Expertises - K & A Legal",
+    "/professional": "Professional - K & A Legal",
+    "/publication": "Publication - K & A Legal",
+    "/contact": "Contact - K & A Legal",
+};
+
 const Navbar: React.FC = () => {
     const [menuOpen, setMenuOpen] = useState(false);
     // const { i18n } = useTranslation();
     // const currentLanguage = i18n.language || "en";
     // const [selectedLang, setSelectedLang] = useState(currentLanguage);
+
+    const location = useLocation();
+    useEffect(() => {
+        document.title = pageTitles[location.pathname] || "K & A Legal";
+    }, [location.pathname]);
 
     // const changeLanguage = (code: string) => {
     //     setSelectedLang(code);
@@ -40,7 +54,7 @@ const Navbar: React.FC = () => {
                         className="text-2xl font-serif font-bold text-primaryGold tracking-wide"
                         onClick={() => setMenuOpen(false)}
                     >
-                        K&amp;A Legal
+                        K & A Legal
                     </NavLink>
 
                     {/* Desktop Menu */}

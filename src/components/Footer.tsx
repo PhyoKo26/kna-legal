@@ -101,7 +101,15 @@ const Footer: React.FC = () => {
             </div>
 
             <div className="mt-10 border-t border-primaryBlue-800 pt-6 text-center text-primaryBlue-400 text-xs select-none">
-                Designed by @ndreas
+                Designed by{" "}
+                <a
+                    href="https://pkkm-portfolio.pages.dev/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-primaryGold"
+                >
+                    @ndreas
+                </a>
             </div>
         </footer>
     );

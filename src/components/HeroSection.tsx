@@ -60,7 +60,7 @@ const HeroSection = () => {
             style={
                 imgHeight
                     ? { height: imgHeight }
-                    : { minHeight: "calc(100vh - 64px)", height: "auto" } // fallback for desktop
+                    : { minHeight: "calc(75vh - 64px)", height: "auto" } // fallback for desktop
             }
         >
             {/* Background slides */}

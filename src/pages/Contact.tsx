@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-// import emailjs from "@emailjs/browser";
+import emailjs from "@emailjs/browser";
 import toast, { Toaster } from "react-hot-toast";
 
 const Contact: React.FC = () => {
@@ -55,19 +55,19 @@ const Contact: React.FC = () => {
         if (!validate()) return;
 
         setLoading(true);
-        // Simulate sending message
+
         toast.promise(
-            // emailjs.send(
-            //     "service_drmz22k",        // Your EmailJS service ID(service_e6nu6uk)
-            //     "template_tr5f2nb",       // Your EmailJS template ID(template_27c1hws)
-            //     formData,                 // Your email template parameters
-            //     "4cHSjERhSHWOiNm4_"       // Your EmailJS public key(xyDqAWIFcxP4cjkON)
-            // ),
-            new Promise((resolve) => {
-                setTimeout(() => {
-                    resolve('Success');
-                }, 1500); // Simulate 2 seconds delay
-            }),
+            emailjs.send(
+                "service_e6nu6uk",
+                "template_n6dcjsk",
+                formData,
+                "xyDqAWIFcxP4cjkON"
+            ),
+            // new Promise((resolve) => {
+            //     setTimeout(() => {
+            //         resolve('Success');
+            //     }, 1500);
+            // }),
             {
                 loading: "Sending message...",
                 success: <b>Message sent successfully!</b>,
