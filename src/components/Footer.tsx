@@ -96,7 +96,7 @@ const Footer: React.FC = () => {
 
                 {/* Copyright */}
                 <div className="flex items-center justify-center md:justify-end text-primaryGold text-sm">
-                    &copy; {new Date().getFullYear()} K&amp;A Legal. All rights reserved.
+                    &copy; {new Date().getFullYear()} K&amp;A Legal Alliance. All rights reserved.
                 </div>
             </div>
 
