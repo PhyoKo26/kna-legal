@@ -81,7 +81,7 @@ const TeamPortfolio = () => {
                             />
                         </div>
                     </div>
-                    <div className="px-10 pt-10 space-y-8">
+                    <div className="px-10 space-y-8">
                         {/* Education */}
                         <section>
                             <SectionTitle icon={<FaGraduationCap className="text-primaryGold" />}>Education</SectionTitle>

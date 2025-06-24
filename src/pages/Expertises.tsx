@@ -12,37 +12,37 @@ const expertise = [
     {
         icon: <FaBuilding className="text-primaryGold-600 text-4xl mb-2" />,
         title: "General Corporate",
-        desc: "We offer all aspects of corporate legal assistance in Myanmar combined with international standard practices for investors and companies doing business in Myanmar, including business formation, structuring, company incorporation, joint ventures, and overseas corporation setups. We assist with governance frameworks, board structures, shareholder agreements, and internal policies aligned with local laws and international best practices.",
+        desc: "We offer all aspects of corporate legal assistance in Myanmar combination with international standard practices for investors and/or companies doing business in Myanmar including existing from Myanmar. We provide business formation and structuring on the most suitable legal entity for your operations in Myanmar, including company incorporation, joint ventures, and overseas corporation setups. We are assisting with the development and implementation of governance frameworks, board structures, shareholder agreements, and internal policies that align with both local laws and international best practices.",
     },
     {
         icon: <FaGlobeAsia className="text-primaryGold-600 text-4xl mb-2" />,
         title: "Cross-Border Transactions",
-        desc: "Specializing in complex cross-border transactions involving Myanmar and international jurisdictions, our team combines deep local legal knowledge with international transactional expertise to support foreign investors, multinational corporations, and local businesses engaged in global activities.",
+        desc: "We specialize in advising clients on complex cross-border transactions involving Myanmar and international jurisdictions. Our team brings together deep local legal knowledge and international transactional expertise to support foreign investors, multinational corporations, and local businesses engaging in global business activities.",
     },
     {
         icon: <FaHandHoldingUsd className="text-primaryGold-600 text-4xl mb-2" />,
         title: "Foreign Direct Investment (FDI)",
-        desc: "We assist international investors in structuring and executing investments in Myanmar, including obtaining approvals from the Myanmar Investment Commission (MIC), Special Economic Zone Management Committee, and other regulatory bodies. We also advise on investor exit approvals and assist with negotiation and documentation.",
+        desc: "We assist international investors with structuring and executing investments in Myanmar, including obtaining necessary approvals from the Myanmar Investment Commission (MIC), Special Economic Zone Management Committee, and other regulatory bodies. We also advise investors exiting Myanmar on obtaining the necessary approvals from various regulatory authorities including assistance with negotiation, the preparation and submission of required documentation.",
     },
     {
         icon: <FaHandshake className="text-primaryGold-600 text-4xl mb-2" />,
         title: "Mergers and Acquisitions (M&A)",
-        desc: "Providing comprehensive legal support for cross-border and domestic M&A transactions, including legal due diligence, transaction structuring, contract negotiation, and post-transaction integration, leveraging our extensive experience.",
+        desc: "We provide comprehensive legal support for both cross-border and domestic M&A transactions, including legal due diligence, transaction structuring, contract negotiation, and post-transaction integration, drawing on our extensive experience in the field.",
     },
     {
         icon: <FaClipboardCheck className="text-primaryGold-600 text-4xl mb-2" />,
         title: "Regulatory Compliance",
-        desc: "Offering advisory services to help businesses maintain full compliance with Myanmar’s regulatory framework, including obtaining licenses and permits, corporate governance, reporting obligations, and industry-specific regulations.",
+        desc: "We offer comprehensive legal advisory services to help businesses maintain full compliance with Myanmar’s regulatory framework. Our support includes obtaining necessary licenses and permits, ensuring ongoing compliance with corporate governance and reporting obligations, and providing guidance on industry-specific regulations.",
     },
     {
         icon: <FaUserTie className="text-primaryGold-600 text-4xl mb-2" />,
         title: "Employment",
-        desc: "Providing legal support on employment and labor law matters, including drafting contracts, advising on workplace policies, ensuring labor regulation compliance, and assisting with disputes and terminations to maintain fair and lawful workplace practices.",
+        desc: "We provide legal support on all aspects of employment and labor law in Myanmar, including drafting employment contracts, advising on workplace policies, ensuring compliance with labor regulations, and assisting with employee disputes and terminations. Our goal is to help employers maintain fair, lawful, and efficient workplace practices in Myanmar.",
     },
     {
         icon: <FaPeace className="text-primaryGold-600 text-4xl mb-2" />,
         title: "Dispute Resolution",
-        desc: "Helping clients resolve legal disputes efficiently through negotiation, mediation, and litigation. We provide strategic advice and representation in commercial, corporate, employment, and regulatory disputes, acting as a bridge between foreign investors and local litigators to meet international standards.",
+        desc: "We assist clients in resolving legal disputes efficiently and effectively through negotiation, mediation, and litigation. Our team provides strategic advice and representation in commercial, corporate, employment, and regulatory disputes, ensuring that our clients’ interests are protected under Myanmar law. We act as a liaison between foreign investors and local litigators in Myanmar, serving as a bridge to ensure that legal dispute resolutions meet international standards.",
     },
 ];
 

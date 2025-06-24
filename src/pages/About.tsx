@@ -37,14 +37,33 @@ const About: React.FC = () => (
             <h1 className="relative text-5xl font-extrabold text-center text-primaryBlue-900 mb-12 drop-shadow-lg tracking-tight">
                 About Us
             </h1>
-            <p className="relative text-xl text-primaryBlue-700 max-w-3xl mx-auto">
-                <span className="text-primaryGold">K &amp; A Legal Alliance</span> is a Myanmar-based law firm founded by Kyi Chan Nyein and Saw Nyan Htun, two distinguished former legal professionals from Nishimura &amp; Asahi, who share a vision of delivering international-standard legal services in Myanmar. <span className="text-primaryGold">K &amp; A Legal Alliance</span> offers comprehensive, solution-oriented, and tailored legal services grounded in the local context. We specialize in all areas of Myanmar law, including corporate law, cross-border transactions, foreign direct investment, mergers and acquisitions, regulatory compliance, employment, and dispute resolution. Drawing on our deep understanding of both Myanmar’s legal framework and international best practices, and the team consisting of attorneys who are fluent in Japanese and English, we envisioned a firm that bridges global standards and local insight.
+            <p className="relative text-lg text-primaryBlue-700 max-w-3xl mx-auto">
+                <span className="font-semibold text-primaryGold">K & A Legal Alliance </span>
+                is a Myanmar-based law firm founded by
+                <span className="font-semibold"> Kyi Chan Nyein </span> and
+                <span className="font-semibold"> Saw Nyan Htun</span>, two distinguished former legal
+                professionals from Nishimura & Asahi, who share a vision of delivering international-standard legal services in Myanmar.
+                <span className="font-semibold text-primaryGold"> K & A Legal Alliance </span>
+                offers comprehensive, solution-oriented, and tailored legal services grounded in the local context. We
+                specialize in all areas of Myanmar law, including corporate law, cross-border transactions, foreign
+                direct investment, mergers and acquisitions, regulatory compliance, employment, and dispute
+                resolution. Drawing on our deep understanding of both Myanmar’s legal framework and
+                international best practices, and the team consisting of attorneys who are fluent in Japanese and
+                English, we envisioned a firm that bridges global standards and local insight.
             </p>
-            <p className="relative text-xl text-primaryBlue-700 max-w-3xl mx-auto mt-4">
-                <span className="text-primaryGold">K &amp; A Legal Alliance</span> is proud to announce its strategic alliance with Nishimura &amp; Asahi, Japan’s largest international law firm. This association marks a significant step in enhancing our cross-border legal capabilities, particularly in supporting Japanese investments and multinational operations in Myanmar. Through this alliance, we bring together deep local expertise and global legal standards to offer solution-oriented, and high-quality legal services across a wide range of corporate practice sectors in Myanmar.
+            <p className="relative text-lg text-primaryBlue-700 max-w-3xl mx-auto mt-4">
+                <span className="font-semibold text-primaryGold">K &amp; A Legal Alliance </span>
+                is proud to announce its strategic alliance with Nishimura & Asahi, Japan’s
+                largest international law firm. This association marks a significant step in enhancing our crossborder legal capabilities, particularly in supporting Japanese investments and multinational
+                operations in Myanmar. Through this alliance, we bring together deep local expertise and global
+                legal standards to offer solution-oriented, and high-quality legal services across a wide range of
+                corporate practice sectors in Myanmar.
             </p>
-            <p className="relative text-xl text-primaryBlue-700 max-w-3xl mx-auto mt-4">
-                Nishimura &amp; Asahi is Japan’s largest and most prominent international law firm, covering all aspects of both domestic and international markets. Nishimura &amp; Asahi is headquartered in Tokyo, and operates over 20 offices worldwide, including key locations in Asia, Europe, the Middle East and North America with more than 900 professionals.
+            <p className="relative text-lg text-primaryBlue-700 max-w-3xl mx-auto mt-4">
+                Nishimura & Asahi is Japan’s largest and most prominent international law firm, covering all
+                aspects of both domestic and international markets. Nishimura & Asahi is headquartered in Tokyo,
+                and operates over 20 offices worldwide, including key locations in Asia, Europe, the Middle East
+                and North America with more than 900 professionals.
             </p>
         </section>
 
