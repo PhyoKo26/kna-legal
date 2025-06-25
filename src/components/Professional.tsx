@@ -5,7 +5,12 @@ import { team } from "../data/professional";
 const Professional: React.FC = () => (
     <section className="max-w-5xl mx-auto pb-20 px-4 sm:px-8">
         <h2 className="text-4xl font-extrabold text-primaryBlue-900 mb-12 text-center">
-            Professionals
+            <Link
+                to="/professionals"
+                aria-label="See Full Team"
+            >
+                Professionals
+            </Link>
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
             {team.map((member) => (

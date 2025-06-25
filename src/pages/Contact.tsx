@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import emailjs from "@emailjs/browser";
 import toast, { Toaster } from "react-hot-toast";
+import { Link } from "react-router-dom";
 
 const Contact: React.FC = () => {
     const [formData, setFormData] = useState({
@@ -89,7 +90,12 @@ const Contact: React.FC = () => {
         <main className="max-w-3xl mx-auto py-16 px-6 sm:px-12 bg-gradient-to-br from-primaryGold-50 via-white/30 to-primaryBlue-50 rounded-lg">
             <Toaster position="top-center" />
             <h2 className="text-4xl font-extrabold mb-10 text-center text-primaryBlue-900">
-                Contact Us
+                <Link
+                    to="/contact"
+                    aria-label="See Full Team"
+                >
+                    Contact Us
+                </Link>
             </h2>
 
             <form onSubmit={handleSubmit} noValidate className="space-y-6">

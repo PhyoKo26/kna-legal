@@ -1,13 +1,24 @@
 import { useState, useEffect, useRef } from "react";
 // import { Link } from "react-router-dom";
-import hero from "/images/hero/hero.jpg";
-// import hero1 from "/images/hero/hero-1.webp";
-// import hero2 from "/images/hero/hero-2.webp";
-// import hero3 from "/images/hero/hero-3.jpeg";
 // import { useTranslation } from "react-i18next";
+import hero1 from "/images/hero/hero-1.jpg";
+import hero2 from "/images/hero/hero-2.jpg";
+// import hero3 from "/images/hero/hero-3.jpg";
+// import hero4 from "/images/hero/hero-4.jpg";
+// import hero5 from "/images/hero/hero-5.jpg";
+// import hero6 from "/images/hero/hero-6.jpg";
+import hero7 from "/images/hero/hero-7.jpg";
+import hero8 from "/images/hero/hero-8.jpg";
+import hero9 from "/images/hero/hero-9.jpg";
+// import hero10 from "/images/hero/hero-10.jpg";
+import hero11 from "/images/hero/hero-11.jpg";
+// import hero12 from "/images/hero/hero-12.jpg";
+import hero13 from "/images/hero/hero-13.jpg";
+import hero14 from "/images/hero/hero-14.jpg";
+// import hero15 from "/images/hero/hero-15.jpg";
 
-const images = [hero];
-const slideInterval = 6000; // 6 seconds
+const images = [hero1, hero7, hero2, hero8, hero9, hero11, hero13, hero14];
+const slideInterval = 4000; // 6 seconds
 
 const HeroSection = () => {
     // const { t } = useTranslation();
@@ -73,7 +84,7 @@ const HeroSection = () => {
             />
             {/* For desktop, use a fixed height background or regular carousel */}
             <div
-                className={`hidden md:block absolute inset-0 bg-center transition-opacity duration-1000 ease-in-out`}
+                className={`hidden md:block absolute inset-0 bg-top transition-opacity duration-1000 ease-in-out`}
                 style={{ backgroundImage: `url(${images[current]})`, backgroundSize: imgHeight ? 'contain' : 'cover' }}
                 aria-hidden="true"
             />

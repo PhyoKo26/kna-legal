@@ -29,10 +29,28 @@ export const team = [
             "Center for Japanese Language Waseda University (Japanese Language Advanced Course)",
             "University of Taunggyi (LL.B.)",
         ],
+        language: [
+            "Myanmar",
+            "Japanese",
+            "English"
+        ],
         experience: [
             "2014 – 2025 - Nishimura & Asahi Yangon Office",
             "2006 – 2007 - LEARNERS English & Japanese Centre (Myanmar)",
             "2005 – 2006 - Myat Kaung & Partners Law Firm (Myanmar)",
+        ],
+        awards: [
+            { title: "Asialaw Leading Lawyers 2017 – Rising Star", imageUrl: "/images/award1.png" },
+            { title: "Asialaw Profiles 2018 – Recommended Individual", imageUrl: "/images/award-default.png" },
+            { title: "IFLR1000 – Rising Star in Finance and Corporate", imageUrl: "/images/award-default.png" },
+            { title: "Chambers Asia-Pacific – Recognized in the General Business Law category (2022, 2023, 2024)", imageUrl: "/images/award-default.png" },
+            { title: "Chambers Global 2025 – Ranked in General Business Law", imageUrl: "/images/award-default.png" },
+        ],
+        awardImages: [
+            { imageUrl: "/images/team/kyi-award-1.jpg" },
+            { imageUrl: "/images/team/kyi-award-2.jpg" },
+            { imageUrl: "/images/team/kyi-award-3.jpg" },
+            { imageUrl: "/images/team/kyi-award-4.jpg" },
         ],
         phone: null,
         email: null,
@@ -69,6 +87,10 @@ export const team = [
             "Yangon University (LL.B.)",
             "Assumption University (B.S.)",
             "Mawlamyine University (B.A.)",
+        ],
+        language: [
+            "Myanmar",
+            "English"
         ],
         experience: [
             "2018 – 2025 - Associate, Nishimura & Asahi, Yangon Office",

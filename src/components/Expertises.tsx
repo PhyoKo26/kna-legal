@@ -32,19 +32,24 @@ const expertise = [
 const Expertise: React.FC = () => (
     <section className="max-w-6xl mx-auto py-16 px-4 sm:px-8">
         <h2 className="text-4xl font-extrabold text-primaryBlue-900 mb-12 text-center">
-            Expertise
+            <Link
+                to="/expertise"
+                aria-label="See Full Team"
+            >
+                Expertise
+            </Link>
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-14">
             {expertise.map(({ id, icon, title, desc }) => (
-                <div
+                <Link
                     key={id}
-                    // to={`/expertises`}
+                    to={`/expertise`}
                     className="bg-white rounded-2xl shadow-md p-8 flex flex-col items-center text-center hover:shadow-xl transition transform hover:-translate-y-1"
                 >
                     {icon}
                     <h3 className="text-xl font-semibold text-primaryGold-600 mb-2">{title}</h3>
                     <p className="text-primaryBlue-700">{desc}</p>
-                </div>
+                </Link>
             ))}
 
             {/* CTA Card */}

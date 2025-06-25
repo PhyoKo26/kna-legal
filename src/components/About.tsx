@@ -34,7 +34,12 @@ const AboutUs = () => (
             <div className="flex items-center space-x-4 mb-6">
                 <FaBalanceScale className="text-yellow-400 text-5xl" />
                 <h2 className="text-4xl font-extrabold text-primaryBlue-900">
-                    About Us
+                    <Link
+                        to="/about"
+                        aria-label="See Full Team"
+                    >
+                        About Us
+                    </Link>
                 </h2>
             </div>
             <div className="w-24 h-1 bg-yellow-400 rounded-full mb-8"></div>
