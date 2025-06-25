@@ -41,15 +41,15 @@ const Expertise: React.FC = () => (
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-14">
             {expertise.map(({ id, icon, title, desc }) => (
-                <Link
+                <div
                     key={id}
-                    to={`/expertise`}
+                    // to={`/expertise`}
                     className="bg-white rounded-2xl shadow-md p-8 flex flex-col items-center text-center hover:shadow-xl transition transform hover:-translate-y-1"
                 >
                     {icon}
                     <h3 className="text-xl font-semibold text-primaryGold-600 mb-2">{title}</h3>
                     <p className="text-primaryBlue-700">{desc}</p>
-                </Link>
+                </div>
             ))}
 
             {/* CTA Card */}
