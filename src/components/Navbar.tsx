@@ -47,14 +47,18 @@ const Navbar: React.FC = () => {
     return (
         <nav className="bg-primaryBlue-900 shadow-md sticky top-0 z-50">
             <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-                <div className="flex justify-between items-center h-16">
+                <div className="flex justify-between items-center h-20">
                     {/* Firm Name */}
                     <NavLink
                         to="/"
                         className="text-2xl font-serif font-bold text-primaryGold tracking-wide"
                         onClick={() => setMenuOpen(false)}
                     >
-                        K & A Legal Alliance
+                        <img
+                            src="/images/logo-kna.png"
+                            alt="K & A Legal Alliance"
+                            className="w-24 h-20 object-cover transform transition-transform duration-500 hover:scale-105"
+                        />
                     </NavLink>
 
                     {/* Desktop Menu */}
