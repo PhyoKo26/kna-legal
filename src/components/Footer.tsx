@@ -48,14 +48,9 @@ const Footer: React.FC = () => {
                                 <FaPhoneAlt className="text-primaryGold" />
                             </span>
                             <span className="flex flex-wrap space-x-3">
-                                <a href="tel:+959787855554" className="hover:underline">
-                                    +95 9 787855554
-                                </a>
-                                <a href="tel:+959250279216" className="hover:underline">
-                                    +95 9 250279216
-                                </a>
-                                <a href="tel:+959420182076" className="hover:underline">
-                                    +95 9 420182076
+                                <span className="font-semibold">Office Phone:</span>
+                                <a href="tel:+959123456789" className="hover:underline">
+                                    +95 9 123456789
                                 </a>
                             </span>
                         </p>
