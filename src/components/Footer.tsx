@@ -49,8 +49,8 @@ const Footer: React.FC = () => {
                             </span>
                             <span className="flex flex-wrap space-x-3">
                                 <span className="font-semibold">Office Phone:</span>
-                                <a href="tel:+959123456789" className="hover:underline">
-                                    +95 9 123456789
+                                <a href="tel:+959886889944" className="hover:underline">
+                                    +95 9 886889944
                                 </a>
                             </span>
                         </p>
