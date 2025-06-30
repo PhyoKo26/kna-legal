@@ -10,7 +10,7 @@ const AboutUs = () => (
                 alt="K & A"
                 className="rounded-3xl shadow-2xl max-w-full h-auto object-cover transform transition-transform duration-500 hover:scale-105"
             /> */}
-            <div className="w-3/4 sm:w-1/2 aspect-square">
+            {/* <div className="w-3/4 sm:w-1/2 aspect-square">
                 <video
                     src="/images/kna-logo.mp4"
                     autoPlay
@@ -20,7 +20,7 @@ const AboutUs = () => (
                     className="rounded-3xl shadow-2xl w-full h-full object-cover"
                     aria-label="K & A"
                 />
-            </div>
+            </div> */}
             <span className="mt-6 text-3xl font-bold text-center bg-gradient-to-r from-primaryGold to-primaryBlue bg-clip-text text-transparent">
                 K &amp; A Legal Alliance
             </span>

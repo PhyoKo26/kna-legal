@@ -75,17 +75,22 @@ const HeroSection = () => {
             }
         >
             {/* Background slides */}
-            <img
+            {/* <img
                 ref={imgRef}
                 src={images[current]}
                 alt=""
                 className="w-full h-auto object-contain block md:hidden"
                 style={{ maxHeight: "60vh" }}
-            />
+            /> */}
             {/* For desktop, use a fixed height background or regular carousel */}
-            <div
+            {/* <div
                 className={`hidden md:block absolute inset-0 bg-top transition-opacity duration-1000 ease-in-out`}
                 style={{ backgroundImage: `url(${images[current]})`, backgroundSize: imgHeight ? 'contain' : 'cover' }}
+                aria-hidden="true"
+            /> */}
+            <div
+                className={`md:block absolute inset-0 bg-center transition-opacity duration-1000 ease-in-out`}
+                style={{ backgroundImage: `url(/images/logo-2.png)`, backgroundSize: imgHeight ? 'contain' : 'cover' }}
                 aria-hidden="true"
             />
             {/* {images.map((img, index) => (
@@ -123,14 +128,14 @@ const HeroSection = () => {
             </div> */}
 
             {/* Progress Bar at bottom */}
-            <div className="absolute bottom-0 left-0 w-full h-1 z-30 overflow-hidden">
+            {/* <div className="absolute bottom-0 left-0 w-full h-1 z-30 overflow-hidden">
                 <div
                     ref={progressRef}
                     className="h-full bg-primaryGold-600"
                     style={{ width: "0%" }}
                     aria-label={`Slide progress: ${current + 1} of ${images.length}`}
                 />
-            </div>
+            </div> */}
 
             {/* Custom shine animation */}
             <style>

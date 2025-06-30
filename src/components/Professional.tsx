@@ -14,7 +14,9 @@ const Professional: React.FC = () => (
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
             {team.map((member) => (
-                <div
+                <Link
+                    to="/professionals"
+                    aria-label="See Full Team"
                     key={member.name}
                     className="relative bg-white/70 backdrop-blur-md rounded-3xl shadow-xl p-8 flex flex-col items-center text-center hover:shadow-2xl transition-all duration-300 border border-primaryGold-100 group"
                 >
@@ -35,7 +37,7 @@ const Professional: React.FC = () => (
                     {/* <p className="text-primaryBlue-700 text-sm mt-1 z-10">
                         <strong>Practice Areas:</strong> {member.practiceAreas.join(", ")}
                     </p> */}
-                </div>
+                </Link>
             ))}
 
             {/* Innovative CTA Card */}
