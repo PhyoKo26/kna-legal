@@ -15,7 +15,7 @@ const Professional: React.FC = () => (
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
             {team.map((member) => (
                 <Link
-                    to="/professionals"
+                    to={`/professionals/${member.id}`}
                     aria-label="See Full Team"
                     key={member.name}
                     className="relative bg-white/70 backdrop-blur-md rounded-3xl shadow-xl p-8 flex flex-col items-center text-center hover:shadow-2xl transition-all duration-300 border border-primaryGold-100 group"

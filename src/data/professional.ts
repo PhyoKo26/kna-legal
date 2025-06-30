@@ -3,6 +3,7 @@ const yearsSince = (startYear: number) => new Date().getFullYear() - startYear;
 
 export const team = [
     {
+        id: "KyiChanNyein",
         name: "Kyi Chan Nyein",
         title: "Managing Partner",
         expYear: yearsSince(2005),
@@ -60,6 +61,7 @@ export const team = [
         bgimg: "/images/team/Kyi.jpg",
     },
     {
+        id: "SawNyanHtun",
         name: "Saw Nyan Htun",
         title: "Partner",
         expYear: yearsSince(2012),

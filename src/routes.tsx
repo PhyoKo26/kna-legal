@@ -3,7 +3,8 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Services from "./pages/Expertises";
 import ServiceDetail from "./pages/ExpertiseDetail";
-import Team from "./pages/Professional";
+import Professional from "./pages/Professional";
+import ProfessionalDetail from "./pages/ProfessionalDetail";
 import Contact from "./pages/Contact";
 // import FAQ from "./pages/FAQ";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
@@ -44,7 +45,8 @@ export const routes: RouteObject[] = [
     { path: "/about", element: <About /> },
     { path: "/expertise", element: <Services /> },
     { path: "/expertise/:id", element: <ServiceDetail /> },
-    { path: "/professionals", element: <Team /> },
+    { path: "/professionals", element: <Professional /> },
+    { path: "/professionals/:id", element: <ProfessionalDetail /> },
     { path: "/publication", element: <Publication /> },
     { path: "/contact", element: <Contact /> },
     // { path: "/faq", element: <FAQ /> },
