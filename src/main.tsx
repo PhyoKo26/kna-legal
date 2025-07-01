@@ -20,7 +20,7 @@ root.render(
       height: '100vh',
       justifyContent: 'center',
       alignItems: 'center',
-      fontSize: '5rem',
+      fontSize: '3rem',
       fontWeight: 'bold'
     }}>
       Coming Soon 🚧
