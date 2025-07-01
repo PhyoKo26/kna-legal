@@ -1,6 +1,6 @@
 import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
-import App from "./App";
+// import App from "./App";
 import "./index.css"; // import Tailwind CSS here
 declare module "swiper/css";
 declare module "swiper/css/navigation";
@@ -14,6 +14,16 @@ const root = createRoot(rootElement);
 
 root.render(
   <BrowserRouter>
-    <App />
+    {/* <App /> */}
+    <div style={{
+      display: 'flex',
+      height: '100vh',
+      justifyContent: 'center',
+      alignItems: 'center',
+      fontSize: '5rem',
+      fontWeight: 'bold'
+    }}>
+      Coming Soon 🚧
+    </div>
   </BrowserRouter>
 );
