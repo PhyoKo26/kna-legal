@@ -1,7 +1,7 @@
 import React from "react";
 import {
     FaEnvelope,
-    FaFacebookF,
+    // FaFacebookF,
     // FaFileContract,
     FaMapMarkerAlt,
     FaPhoneAlt,
