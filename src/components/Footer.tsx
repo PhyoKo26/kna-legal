@@ -1,6 +1,7 @@
 import React from "react";
 import {
     FaEnvelope,
+    FaFacebookF,
     // FaFileContract,
     FaMapMarkerAlt,
     FaPhoneAlt,
@@ -57,12 +58,12 @@ const Footer: React.FC = () => {
                         {/* <p className="flex items-center space-x-3 mt-4">
                             <FaFacebookF className="text-primaryGold" />
                             <a
-                                href="https://www.facebook.com/yourpage"
+                                href="https://www.facebook.com/share/1CvFyTsSGc/?mibextid=wwXIfr"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="hover:underline"
                             >
-                                K&amp;A Legal
+                                K & A Legal Alliance
                             </a>
                         </p> */}
                     </address>

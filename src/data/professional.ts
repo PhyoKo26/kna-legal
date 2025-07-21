@@ -57,7 +57,7 @@ export const team = [
         email: null,
         linkedin: null,
         facebook: null,
-        img: "/images/team/Kyi-Chan-Nyei.jpg",
+        img: "/images/team/Kyi-Chan-Nyein.jpg",
         bgimg: "/images/team/Kyi.jpg",
     },
     {

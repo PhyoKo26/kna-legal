@@ -44,10 +44,10 @@ const AboutUs = () => (
             </div>
             <div className="w-24 h-1 bg-yellow-400 rounded-full mb-8"></div>
             <p className="text-primaryBlue-800 text-lg leading-relaxed mb-4">
-                <span className="font-semibold text-primaryGold">K &amp; A Legal Alliance</span> is a Myanmar-based law firm founded by seasoned professionals from Nishimura &amp; Asahi. We blend global standards with local insight to deliver trusted, tailored legal services across corporate law, cross-border transactions, and dispute resolution.
+                <span className="font-semibold text-primaryGold">K &amp; A Legal Alliance</span> is a Myanmar-based law firm founded by seasoned professionals. We blend global standards with local insight to deliver trusted, tailored legal services across corporate law, cross-border transactions, and dispute resolution.
             </p>
             <p className="text-primaryBlue-700 text-md leading-relaxed mb-8">
-                Our strategic alliance with Nishimura &amp; Asahi enhances our cross-border capabilities, enabling us to support Japanese investments and multinational operations in Myanmar with excellence and integrity.
+                Our strategic alliance with <span className="font-semibold">Nishimura & Asahi</span> enables us to support Japanese investments and multinational operations in Myanmar with excellence and integrity.
             </p>
             <Link
                 to="/about"
