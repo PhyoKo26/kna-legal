@@ -1,18 +1,18 @@
 import React from "react";
 import {
     FaEnvelope,
+    FaFileContract,
     // FaFacebookF,
-    // FaFileContract,
     FaMapMarkerAlt,
     FaPhoneAlt,
-    // FaShieldAlt
+    FaShieldAlt,
 } from "react-icons/fa";
-// import { Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 const Footer: React.FC = () => {
     return (
         <footer className="bg-primaryBlue-900 text-white py-12 px-6 sm:px-12">
-            <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+            <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
                 {/* Contact Info */}
                 <div>
                     <h3 className="text-xl font-semibold mb-4 text-primaryGold">Contact Information</h3>
@@ -70,7 +70,7 @@ const Footer: React.FC = () => {
                 </div>
 
                 {/* Legal Links */}
-                {/* <div className="flex flex-col">
+                <div className="flex flex-col">
                     <h3 className="text-xl font-semibold mb-4 text-primaryGold">Legal</h3>
                     <nav className="flex flex-col space-y-3 text-primaryGold">
                         <Link
@@ -88,7 +88,7 @@ const Footer: React.FC = () => {
                             <span>Terms &amp; Conditions</span>
                         </Link>
                     </nav>
-                </div> */}
+                </div>
 
                 {/* Copyright */}
                 <div className="flex items-center justify-center md:justify-end text-primaryGold text-sm">

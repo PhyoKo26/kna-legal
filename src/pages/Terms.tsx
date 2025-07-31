@@ -58,7 +58,7 @@ const TermsAndConditions: React.FC = () => {
                 </p>
             </section>
 
-            <section>
+            {/* <section>
                 <h3 className="text-xl font-semibold text-gray-800 mb-3">Contact Information</h3>
                 <p className="text-gray-700">
                     If you have any questions about these Terms, please contact us at:
@@ -69,7 +69,7 @@ const TermsAndConditions: React.FC = () => {
                     Email: info@kalawfirm.com<br />
                     Phone: (123) 456-7890
                 </p>
-            </section>
+            </section> */}
         </main>
     );
 };

@@ -103,7 +103,7 @@ const PrivacyPolicy: React.FC = () => {
                 </p>
             </section>
 
-            <section>
+            {/* <section>
                 <h3 className="text-xl font-semibold text-gray-800 mb-3">Contact Us</h3>
                 <p className="text-gray-700">
                     If you have any questions about this Privacy Policy, please contact us at:
@@ -114,7 +114,7 @@ const PrivacyPolicy: React.FC = () => {
                     Email: info@kalawfirm.com<br />
                     Phone: (123) 456-7890
                 </p>
-            </section>
+            </section> */}
         </main>
     );
 };

@@ -53,7 +53,7 @@ const AboutUs = () => (
                 to="/about"
                 className="inline-block px-8 py-3 bg-gradient-to-r from-yellow-400 via-yellow-500 to-yellow-600 text-primaryBlue-900 font-semibold rounded-full shadow-lg hover:from-yellow-500 hover:to-yellow-700 transition transform hover:scale-105"
             >
-                Learn More
+                Who We Are
             </Link>
         </div>
 
