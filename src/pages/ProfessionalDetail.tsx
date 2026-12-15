@@ -12,6 +12,7 @@ import {
 } from "react-icons/fa";
 import { useParams, useNavigate } from "react-router-dom";
 import { team } from "../data/professional";
+import { useTranslation } from "react-i18next";
 
 const SectionTitle = ({
     icon,
@@ -34,6 +35,8 @@ const languageFlags: any = {
 
 const TeamPortfolioDetail = () => {
     const navigate = useNavigate();
+    const { i18n, t } = useTranslation();
+    const currentLanguage = i18n.language || "en";
     const { id } = useParams<{ id: string }>();
     const [isLargeScreen, setIsLargeScreen] = useState(() => window.innerWidth >= 1024);
 
@@ -63,6 +66,34 @@ const TeamPortfolioDetail = () => {
         );
     }
 
+    const getLocalizedBio = (memberObj: any) => {
+        if (currentLanguage === 'my') return memberObj.bio_my || memberObj.bio;
+        if (currentLanguage === 'jp') return memberObj.bio_jp || memberObj.bio;
+        return memberObj.bio;
+    };
+
+    const getLocalizedEducation = (memberObj: any) => {
+        if (currentLanguage === 'my') return memberObj.education_my || memberObj.education;
+        if (currentLanguage === 'jp') return memberObj.education_jp || memberObj.education;
+        return memberObj.education;
+    };
+
+    const getLocalizedLanguages = (memberObj: any) => {
+        if (currentLanguage === 'my') return memberObj.language_my || memberObj.language;
+        if (currentLanguage === 'jp') return memberObj.language_jp || memberObj.language;
+        return memberObj.language;
+    };
+    const getLocalizedExperience = (memberObj: any) => {
+        if (currentLanguage === 'my') return memberObj.experience_my || memberObj.experience;
+        if (currentLanguage === 'jp') return memberObj.experience_jp || memberObj.experience;
+        return memberObj.experience;
+    };
+    const getLocalizedAwards = (memberObj: any) => {
+        if (currentLanguage === 'my') return memberObj.awards_my || memberObj.awards;
+        if (currentLanguage === 'jp') return memberObj.awards_jp || memberObj.awards;
+        return memberObj.awards;
+    };
+
     return (
         <main className="max-w-7xl mx-auto py-20 px-6 space-y-20">
             {/* Go Back Button */}
@@ -73,7 +104,7 @@ const TeamPortfolioDetail = () => {
                     aria-label="Go back"
                 >
                     <FaArrowLeft />
-                    Go Back
+                    {t('Go_Back')}
                 </button>
             </div>
 
@@ -88,18 +119,39 @@ const TeamPortfolioDetail = () => {
                     {/* Details Left */}
                     <div className="md:w-2/3 p-10 flex flex-col justify-center space-y-8">
                         <div>
-                            <h3 className="text-4xl font-bold text-primaryBlue-900">{member.name}</h3>
+                            <h3 className="text-4xl font-bold text-primaryBlue-900">
+                                {currentLanguage === 'my'
+                                    ? (member.name_my || member.name)
+                                    : currentLanguage === 'jp'
+                                        ? (member.name_jp || member.name)
+                                        : member.name
+                                }
+                            </h3>
                             <p className="text-primaryGold-700 font-semibold text-2xl mt-1">
-                                {member.title} &middot; {member.expYear} yrs experience
+                                {currentLanguage === 'my'
+                                    ? (member.title_my || member.title)
+                                    : currentLanguage === 'jp'
+                                        ? (member.title_jp || member.title)
+                                        : member.title
+                                }
+                                {' '}&middot;{' '}{member.expYear} {t('years_experience')}
                             </p>
                             <p className="text-primaryBlue-700 mt-3 max-w-xl">
-                                <strong>Practice Areas:</strong> {member.practiceAreas.join(", ")}
+                                <strong>{t('Practice_Areas')}:</strong>{' '}
+                                {
+                                    (currentLanguage === 'my'
+                                        ? (member.practiceAreas_my || member.practiceAreas)
+                                        : currentLanguage === 'jp'
+                                            ? (member.practiceAreas_jp || member.practiceAreas)
+                                            : member.practiceAreas
+                                    ).join(", ")
+                                }
                             </p>
                         </div>
 
                         {/* Biography paragraphs */}
                         <section className="text-primaryBlue-700 space-y-4 max-w-xl">
-                            {member.bio.map((paragraph: any, i: any) => (
+                            {getLocalizedBio(member)?.map((paragraph: string, i: number) => (
                                 <p key={i}>{paragraph}</p>
                             ))}
                         </section>
@@ -118,9 +170,9 @@ const TeamPortfolioDetail = () => {
                 <div className="px-10 space-y-8">
                     {/* Education */}
                     <section>
-                        <SectionTitle icon={<FaGraduationCap className="text-primaryGold" />}>Education</SectionTitle>
+                        <SectionTitle icon={<FaGraduationCap className="text-primaryGold" />}>{t('Education')}</SectionTitle>
                         <ul className="list-disc list-inside text-primaryBlue-700 space-y-1">
-                            {member.education.map((edu: any, i: any) => (
+                            {getLocalizedEducation(member)?.map((edu: string, i: number) => (
                                 <li key={i}>{edu}</li>
                             ))}
                         </ul>
@@ -128,8 +180,8 @@ const TeamPortfolioDetail = () => {
 
                     {/* Language */}
                     <section className="mt-8">
-                        <SectionTitle icon={<FaLanguage className="text-primaryGold" />}>Languages</SectionTitle>
-                        <div className="flex flex-wrap gap-3 mt-2">
+                        <SectionTitle icon={<FaLanguage className="text-primaryGold" />}>{t('Languages')}</SectionTitle>
+                        {/* <div className="flex flex-wrap gap-3 mt-2">
                             {member.language.map((lang: any, i: any) => (
                                 <span
                                     key={i}
@@ -138,14 +190,29 @@ const TeamPortfolioDetail = () => {
                                     {languageFlags[lang] || "🏳️"} {lang}
                                 </span>
                             ))}
+                        </div> */}
+                        <div className="flex flex-wrap gap-3 mt-2">
+                            {getLocalizedLanguages(member)?.map((lang: string, i: number) => {
+                                // Fall back to the original English array at index `i` for flag lookup
+                                const baseLang = member.language?.[i] || lang;
+
+                                return (
+                                    <span
+                                        key={i}
+                                        className="bg-primaryBlue text-primaryGold px-3 py-1 rounded-full font-semibold shadow-sm"
+                                    >
+                                        {languageFlags[baseLang] || "🏳️"} {lang}
+                                    </span>
+                                );
+                            })}
                         </div>
                     </section>
 
                     {/* Professional Experience */}
                     <section className="mt-8">
-                        <SectionTitle icon={<FaBriefcase className="text-primaryGold" />}>Professional Experience</SectionTitle>
+                        <SectionTitle icon={<FaBriefcase className="text-primaryGold" />}>{t('Professional_Experience')}</SectionTitle>
                         <ul className="list-disc list-inside text-primaryBlue-700 space-y-1">
-                            {member.experience.map((exp: any, i: any) => (
+                            {getLocalizedExperience(member)?.map((exp: string, i: number) => (
                                 <li key={i}>{exp}</li>
                             ))}
                         </ul>
@@ -155,15 +222,15 @@ const TeamPortfolioDetail = () => {
                     {member.awards && member.awards.length > 0 && (
                         <section className="mt-8">
                             <SectionTitle icon={<FaAward className="text-primaryGold" />}>
-                                Awards and Recognition
+                                {t('Awards&Recognition')}
                             </SectionTitle>
                             <div className="bg-gradient-to-r from-primaryGold/10 via-primaryGold/0 to-primaryBlue-100/30 border-l-8 border-primaryGold p-8 rounded-2xl shadow-lg space-y-8">
                                 <p className="text-primaryBlue-900 text-lg leading-relaxed font-semibold">
-                                    Kyi Chan Nyein has been recognized for his outstanding legal expertise and contributions to the profession through numerous prestigious awards. His accolades include:
+                                    {t('AwardsDesc1')}
                                 </p>
                                 <ul className="list-disc list-inside text-primaryBlue-700 space-y-2 mb-6 pl-5">
-                                    {member.awards.map(({ title }: any) => (
-                                        <li>{title}</li>
+                                    {getLocalizedAwards(member)?.map((award: any, i: number) => (
+                                        <li key={i}>{award.title}</li>
                                     ))}
                                 </ul>
 
@@ -183,7 +250,7 @@ const TeamPortfolioDetail = () => {
                                 </div>
 
                                 <p className="text-primaryBlue-700 text-base leading-relaxed mt-4">
-                                    These recognitions underscore his commitment to excellence and his growing influence in the field of international and corporate law.
+                                    {t('AwardsDesc2')}
                                 </p>
                             </div>
                         </section>
@@ -200,7 +267,7 @@ const TeamPortfolioDetail = () => {
                                 <FaPhone size={20} className="text-primaryGold" /> {member.phone}
                             </a>
                         )} */}
-                        {member.email && (
+                        {/* {member.email && (
                             <a
                                 href={`mailto:${member.email}`}
                                 className="flex items-center gap-2 hover:text-primaryGold-600 transition"
@@ -208,8 +275,8 @@ const TeamPortfolioDetail = () => {
                             >
                                 <FaEnvelope size={20} className="text-primaryGold" /> {member.email}
                             </a>
-                        )}
-                        {member.linkedin && (
+                        )} */}
+                        {/* {member.linkedin && (
                             <a
                                 href={member.linkedin}
                                 target="_blank"
@@ -219,8 +286,8 @@ const TeamPortfolioDetail = () => {
                             >
                                 <FaLinkedin size={20} className="text-primaryGold" /> LinkedIn
                             </a>
-                        )}
-                        {member.facebook && (
+                        )} */}
+                        {/* {member.facebook && (
                             <a
                                 href={member.facebook}
                                 target="_blank"
@@ -230,7 +297,7 @@ const TeamPortfolioDetail = () => {
                             >
                                 <FaFacebook size={20} className="text-primaryGold" /> Facebook
                             </a>
-                        )}
+                        )} */}
                     </div>
                 </div>
             </div>

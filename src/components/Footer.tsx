@@ -1,4 +1,5 @@
 import React from "react";
+import { useTranslation } from "react-i18next";
 import {
     FaEnvelope,
     FaFileContract,
@@ -10,12 +11,14 @@ import {
 import { Link } from "react-router-dom";
 
 const Footer: React.FC = () => {
+    const { t } = useTranslation();
+
     return (
         <footer className="bg-primaryBlue-900 text-white py-12 px-6 sm:px-12">
             <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
                 {/* Contact Info */}
                 <div>
-                    <h3 className="text-xl font-semibold mb-4 text-primaryGold">Contact Information</h3>
+                    <h3 className="text-xl font-semibold mb-4 text-primaryGold">{t('Contact_Information')}</h3>
                     <address className="not-italic space-y-4 text-primaryGold">
                         <p className="flex items-center space-x-3">
                             <span>
@@ -27,7 +30,7 @@ const Footer: React.FC = () => {
                                 rel="noopener noreferrer"
                                 className="hover:underline"
                             >
-                                Address: #403, Building F, 4th Floor, Kabar Aye Villa Housing, Kabar Aye Pagoda Road, (5) Ward, Mayangone Township, Yangon
+                                {t('Address')}
                             </a>
                         </p>
 
@@ -49,7 +52,7 @@ const Footer: React.FC = () => {
                                 <FaPhoneAlt className="text-primaryGold" />
                             </span>
                             <span className="flex flex-wrap space-x-3">
-                                <span className="font-semibold">Office Phone:</span>
+                                <span className="font-semibold">{t('Office_Phone')}</span>
                                 <a href="tel:+959886889944" className="hover:underline">
                                     +95 9 886889944
                                 </a>
@@ -71,28 +74,28 @@ const Footer: React.FC = () => {
 
                 {/* Legal Links */}
                 <div className="flex flex-col">
-                    <h3 className="text-xl font-semibold mb-4 text-primaryGold">Legal</h3>
+                    <h3 className="text-xl font-semibold mb-4 text-primaryGold">{t('Legal')}</h3>
                     <nav className="flex flex-col space-y-3 text-primaryGold">
                         <Link
                             to="/privacy-policy"
                             className="flex items-center space-x-2 hover:text-primaryGold-800 transition-colors"
                         >
                             <FaShieldAlt />
-                            <span>Privacy Policy</span>
+                            <span>{t('Privacy_Policy')}</span>
                         </Link>
                         <Link
                             to="/terms"
                             className="flex items-center space-x-2 hover:text-primaryGold-800 transition-colors"
                         >
                             <FaFileContract />
-                            <span>Terms &amp; Conditions</span>
+                            <span>{t('Terms&Conditions')}</span>
                         </Link>
                     </nav>
                 </div>
 
                 {/* Copyright */}
                 <div className="flex items-center justify-center md:justify-end text-primaryGold text-sm">
-                    &copy; {new Date().getFullYear()} K&amp;A Legal Alliance. All rights reserved.
+                    &copy; {new Date().getFullYear()} {t('K&A')}. {t('All_rights_reserved')}
                 </div>
             </div>
 

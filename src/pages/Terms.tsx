@@ -1,75 +1,90 @@
+import React from "react";
+import { useTranslation } from "react-i18next";
+
 const TermsAndConditions: React.FC = () => {
+    const { t } = useTranslation();
+
     return (
         <main className="max-w-3xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-extrabold text-gray-900 mb-6">Terms &amp; Conditions</h2>
+            <h2 className="text-3xl font-extrabold text-gray-900 mb-6">
+                {t("Terms&Conditions")}
+            </h2>
 
+            {/* Introduction */}
             <section className="mb-8">
-                <h3 className="text-xl font-semibold text-gray-800 mb-3">Introduction</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mb-3">
+                    {t("Introduction")}
+                </h3>
                 <p className="text-gray-700 mb-2">
-                    Welcome to K&amp;A Legal. These Terms and Conditions ("Terms") govern your use of our website and legal services. By accessing or using our services, you agree to comply with and be bound by these Terms. If you do not agree, please do not use our services.
+                    {t("Terms_Intro_Desc")}
                 </p>
             </section>
 
+            {/* User Responsibilities */}
             <section className="mb-8">
-                <h3 className="text-xl font-semibold text-gray-800 mb-3">User Responsibilities</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mb-3">
+                    {t("Terms_User_Title")}
+                </h3>
                 <p className="text-gray-700 mb-2">
-                    You agree to use our website and services lawfully and ethically. You must not:
+                    {t("Terms_User_Desc")}
                 </p>
                 <ul className="list-disc list-inside text-gray-700">
-                    <li>Provide false or misleading information</li>
-                    <li>Use the site for unlawful purposes</li>
-                    <li>Interfere with or disrupt the website’s operation</li>
-                    <li>Violate any applicable laws or regulations</li>
+                    <li>{t("Terms_User_Item1")}</li>
+                    <li>{t("Terms_User_Item2")}</li>
+                    <li>{t("Terms_User_Item3")}</li>
+                    <li>{t("Terms_User_Item4")}</li>
                 </ul>
             </section>
 
+            {/* Intellectual Property */}
             <section className="mb-8">
-                <h3 className="text-xl font-semibold text-gray-800 mb-3">Intellectual Property</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mb-3">
+                    {t("Terms_IP_Title")}
+                </h3>
                 <p className="text-gray-700">
-                    All content on this website, including text, graphics, logos, and software, is the property of K&amp;A Legal or its licensors and is protected by intellectual property laws. You may not reproduce, distribute, or create derivative works without our prior written consent.
+                    {t("Terms_IP_Desc")}
                 </p>
             </section>
 
+            {/* Limitation of Liability */}
             <section className="mb-8">
-                <h3 className="text-xl font-semibold text-gray-800 mb-3">Limitation of Liability</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mb-3">
+                    {t("Terms_Liability_Title")}
+                </h3>
                 <p className="text-gray-700">
-                    K&amp;A Legal provides services on an "as is" basis and makes no warranties regarding the accuracy or completeness of information. We are not liable for any damages arising from your use of our website or services, to the fullest extent permitted by law.
+                    {t("Terms_Liability_Desc")}
                 </p>
             </section>
 
+            {/* Termination */}
             <section className="mb-8">
-                <h3 className="text-xl font-semibold text-gray-800 mb-3">Termination</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mb-3">
+                    {t("Terms_Termination_Title")}
+                </h3>
                 <p className="text-gray-700">
-                    We reserve the right to terminate or suspend your access to our services at any time, without prior notice, for conduct that we believe violates these Terms or is harmful to other users.
+                    {t("Terms_Termination_Desc")}
                 </p>
             </section>
 
+            {/* Governing Law */}
             <section className="mb-8">
-                <h3 className="text-xl font-semibold text-gray-800 mb-3">Governing Law</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mb-3">
+                    {t("Terms_Law_Title")}
+                </h3>
                 <p className="text-gray-700">
-                    These Terms are governed by and construed in accordance with the laws of [Your Jurisdiction]. Any disputes arising under or in connection with these Terms shall be subject to the exclusive jurisdiction of the courts located in [Your Jurisdiction].
+                    {t("Terms_Law_Desc")}
                 </p>
             </section>
 
+            {/* Changes to Terms */}
             <section className="mb-8">
-                <h3 className="text-xl font-semibold text-gray-800 mb-3">Changes to Terms</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mb-3">
+                    {t("Terms_Changes_Title")}
+                </h3>
                 <p className="text-gray-700">
-                    We may update these Terms from time to time. Changes will be posted on this page with an updated effective date. Continued use of our services after changes constitutes acceptance of the new Terms.
+                    {t("Terms_Changes_Desc")}
                 </p>
             </section>
-
-            {/* <section>
-                <h3 className="text-xl font-semibold text-gray-800 mb-3">Contact Information</h3>
-                <p className="text-gray-700">
-                    If you have any questions about these Terms, please contact us at:
-                </p>
-                <p className="text-gray-700">
-                    K&amp;A Legal<br />
-                    123 Main Street, City, Country<br />
-                    Email: info@kalawfirm.com<br />
-                    Phone: (123) 456-7890
-                </p>
-            </section> */}
         </main>
     );
 };

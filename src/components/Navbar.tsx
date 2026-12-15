@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from "react";
 import { NavLink, useLocation } from "react-router-dom";
-// import { useTranslation } from "react-i18next";
-// import CustomSelect from "./CustomSelect"; // Make sure this path is correct
+import { useTranslation } from "react-i18next";
+import CustomSelect from "./CustomSelect"; // Make sure this path is correct
 
 const navLinks = [
     { to: "/", label: "Home" },
-    { to: "/about", label: "About Us" },
+    { to: "/about", label: "About_Us" },
     { to: "/expertise", label: "Expertise" },
     { to: "/professionals", label: "Professionals" },
     { to: "/publication", label: "Publication" },
@@ -13,11 +13,11 @@ const navLinks = [
     // { to: "/faq", label: "FAQ" },
 ];
 
-// const languages = [
-//     { value: "en", label: "English" },
-//     { value: "jp", label: "日本語" },
-//     { value: "my", label: "မြန်မာ" },
-// ];
+const languages = [
+    { value: "en", label: "English" },
+    { value: "jp", label: "日本語" },
+    { value: "my", label: "မြန်မာ" },
+];
 
 const pageTitles: Record<string, string> = {
     "/": "Home - K & A Legal Alliance",
@@ -30,19 +30,19 @@ const pageTitles: Record<string, string> = {
 
 const Navbar: React.FC = () => {
     const [menuOpen, setMenuOpen] = useState(false);
-    // const { i18n } = useTranslation();
-    // const currentLanguage = i18n.language || "en";
-    // const [selectedLang, setSelectedLang] = useState(currentLanguage);
+    const { i18n, t } = useTranslation();
+    const currentLanguage = i18n.language || "en";
+    const [selectedLang, setSelectedLang] = useState(currentLanguage);
 
     const location = useLocation();
     useEffect(() => {
         document.title = pageTitles[location.pathname] || "K & A Legal Alliance";
     }, [location.pathname]);
 
-    // const changeLanguage = (code: string) => {
-    //     setSelectedLang(code);
-    //     i18n.changeLanguage(code);
-    // };
+    const changeLanguage = (code: string) => {
+        setSelectedLang(code);
+        i18n.changeLanguage(code);
+    };
 
     return (
         <nav className="bg-primaryBlue-900 shadow-md sticky top-0 z-50">
@@ -75,30 +75,30 @@ const Navbar: React.FC = () => {
                                 }
                                 onClick={() => setMenuOpen(false)}
                             >
-                                {label}
+                                {t(label)}
                             </NavLink>
                         ))}
 
                         {/* Desktop Language Selector */}
-                        {/* <CustomSelect
+                        <CustomSelect
                             options={languages}
                             selected={selectedLang}
                             onChange={changeLanguage}
                             placeholder={"English"}
-                            // className="text-primaryGold"
-                        /> */}
+                        // className="text-primaryGold"
+                        />
                     </div>
 
                     {/* Mobile Hamburger */}
                     <div className="lg:hidden flex items-center space-x-4 text-primaryGold">
                         {/* Mobile Language Selector */}
-                        {/* <CustomSelect
+                        <CustomSelect
                             options={languages}
                             selected={selectedLang}
                             onChange={changeLanguage}
                             placeholder={"English"}
-                            // className="text-primaryGold"
-                        /> */}
+                        // className="text-primaryGold"
+                        />
 
                         <button
                             onClick={() => setMenuOpen(!menuOpen)}
@@ -158,7 +158,7 @@ const Navbar: React.FC = () => {
                                 }
                                 onClick={() => setMenuOpen(false)}
                             >
-                                {label}
+                                {t(label)}
                             </NavLink>
                         ))}
                     </div>

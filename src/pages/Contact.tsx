@@ -2,8 +2,11 @@ import React, { useState } from "react";
 import emailjs from "@emailjs/browser";
 import toast, { Toaster } from "react-hot-toast";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 
 const Contact: React.FC = () => {
+    const { t } = useTranslation();
+
     const [formData, setFormData] = useState({
         name: "",
         email: "",
@@ -94,7 +97,7 @@ const Contact: React.FC = () => {
                     to="/contact"
                     aria-label="See Full Team"
                 >
-                    Contact Us
+                    {t('Contact_Us')}
                 </Link>
             </h2>
 
@@ -105,7 +108,7 @@ const Contact: React.FC = () => {
                         htmlFor="name"
                         className="block mb-2 font-medium text-primaryBlue-700"
                     >
-                        Your Name
+                        {t('Your_Name')}
                     </label>
                     <input
                         id="name"
@@ -138,7 +141,7 @@ const Contact: React.FC = () => {
                         htmlFor="email"
                         className="block mb-2 font-medium text-primaryBlue-700"
                     >
-                        Your Email
+                        {t('Your_Email')}
                     </label>
                     <input
                         id="email"
@@ -171,7 +174,7 @@ const Contact: React.FC = () => {
                         htmlFor="phone"
                         className="block mb-2 font-medium text-primaryBlue-700"
                     >
-                        Phone Number
+                        {t('Phone_Number')}
                     </label>
                     <input
                         id="phone"
@@ -204,7 +207,7 @@ const Contact: React.FC = () => {
                         htmlFor="message"
                         className="block mb-2 font-medium text-primaryBlue-700"
                     >
-                        Your Message
+                        {t('Your_Message')}
                     </label>
                     <textarea
                         id="message"
@@ -235,7 +238,7 @@ const Contact: React.FC = () => {
                     type="submit"
                     className={`w-full bg-primaryGold text-primaryBlue-900 font-semibold py-3 rounded-md shadow focus:outline-none focus:ring-2 focus:ring-primaryGold transition ${loading ? "opacity-50 cursor-not-allowed" : "hover:bg-primaryGold-700"}`}
                 >
-                    {loading ? "Sending..." : "Send Message"}
+                    {loading ? t('Sending') : t('Send_Message')}
                 </button>
             </form>
         </main>
