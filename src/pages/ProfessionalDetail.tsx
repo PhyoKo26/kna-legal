@@ -152,7 +152,7 @@ const TeamPortfolioDetail = () => {
                     </section>
 
                     {/* Awards and Recognition */}
-                    {member.awards && member.awards.length > 0 && (
+                    {/* {member.awards && member.awards.length > 0 && (
                         <section className="mt-8">
                             <SectionTitle icon={<FaAward className="text-primaryGold" />}>
                                 Awards and Recognition
@@ -187,7 +187,7 @@ const TeamPortfolioDetail = () => {
                                 </p>
                             </div>
                         </section>
-                    )}
+                    )} */}
 
                     {/* Contact */}
                     <div className="flex flex-wrap gap-6 mt-6 text-primaryBlue-700">
