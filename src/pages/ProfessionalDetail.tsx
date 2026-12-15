@@ -7,7 +7,7 @@ import {
     FaGraduationCap,
     FaBriefcase,
     FaLanguage,
-    FaAward,
+    // FaAward,
     FaArrowLeft,
 } from "react-icons/fa";
 import { useParams, useNavigate } from "react-router-dom";

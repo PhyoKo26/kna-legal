@@ -7,7 +7,7 @@ import {
     FaGraduationCap,
     FaBriefcase,
     FaLanguage,
-    FaAward,
+    // FaAward,
 } from "react-icons/fa";
 import { team } from "../data/professional";
 
