@@ -7,7 +7,7 @@ import {
     FaGraduationCap,
     FaBriefcase,
     FaLanguage,
-    // FaAward,
+    FaAward,
     FaArrowLeft,
 } from "react-icons/fa";
 import { useParams, useNavigate } from "react-router-dom";
@@ -152,7 +152,7 @@ const TeamPortfolioDetail = () => {
                     </section>
 
                     {/* Awards and Recognition */}
-                    {/* {member.awards && member.awards.length > 0 && (
+                    {member.awards && member.awards.length > 0 && (
                         <section className="mt-8">
                             <SectionTitle icon={<FaAward className="text-primaryGold" />}>
                                 Awards and Recognition
@@ -167,7 +167,7 @@ const TeamPortfolioDetail = () => {
                                     ))}
                                 </ul>
 
-                                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 justify-items-center">
+                                {/* <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 justify-items-center">
                                     {member.awardImages.map(({ imageUrl }: any, index: any) => (
                                         <div key={index} className="flex justify-center">
                                             {imageUrl && (
@@ -180,14 +180,14 @@ const TeamPortfolioDetail = () => {
                                             )}
                                         </div>
                                     ))}
-                                </div>
+                                </div> */}
 
                                 <p className="text-primaryBlue-700 text-base leading-relaxed mt-4">
                                     These recognitions underscore his commitment to excellence and his growing influence in the field of international and corporate law.
                                 </p>
                             </div>
                         </section>
-                    )} */}
+                    )}
 
                     {/* Contact */}
                     <div className="flex flex-wrap gap-6 mt-6 text-primaryBlue-700">
